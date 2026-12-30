@@ -1,3 +1,0 @@
-on tick
-  show display1 "Скорость " + str(read(accel1))
-end

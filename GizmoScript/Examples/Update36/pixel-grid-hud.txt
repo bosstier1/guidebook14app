@@ -1,3 +1,0 @@
-<screen dock="full">
-  <cells id="area" cols="3" rows="2" value="{field}" tiles="mint,apple"/>
-</screen>

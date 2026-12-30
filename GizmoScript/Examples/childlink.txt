@@ -1,3 +1,0 @@
-on press button1
-  show display1 child("ping",42)
-end

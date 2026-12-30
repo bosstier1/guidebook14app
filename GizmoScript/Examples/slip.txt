@@ -1,7 +1,0 @@
-on start
-  out port1 1
-end
-on touch pad1
-  out print1 "Заказ принят"
-  out holo1 "Готово"
-end

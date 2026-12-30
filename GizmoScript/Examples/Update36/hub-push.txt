@@ -1,5 +1,0 @@
-init rover
-add code main
-add ui panel
-status
-push
