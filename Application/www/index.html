@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'self'; style-src 'self' 'unsafe-inline'; font-src data:; img-src 'self' data: https://wiki.deadspace14.net; media-src https://wiki.deadspace14.net; connect-src 'self' https://wiki.deadspace14.net https://*.workers.dev https://hub.spacestation14.com https://api.github.com http://localhost:* http://127.0.0.1:*; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="gb-online" content="https://guide-book-14-presence.bosstier1.workers.dev/online">
+<title>Guide Book 14</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGNsYXNzPSJtYXJrMzgiIHdpZHRoPSIzNiIgaGVpZ2h0PSIzNiIgdmlld0JveD0iMCAwIDQ0IDQ0IiBmaWxsPSJub25lIiBhcmlhLWhpZGRlbj0idHJ1ZSI+CiA8cGF0aCBmaWxsPSIjZmZmIiBkPSJNNCAxMy41UTEyIDEzLjUgMjAuNSAxOVYzN1ExMiAzMSA0IDMxWk00MCAxMy41UTMyIDEzLjUgMjMuNSAxOVYzN1EzMiAzMSA0MCAzMVoiLz4KIDxwYXRoIGQ9Ik0yMiAxUTIzIDggMzAgOVEyMyAxMCAyMiAxN1EyMSAxMCAxNCA5UTIxIDggMjIgMVoiIGZpbGw9IiNmM2Q2YTIiLz4KIDxwYXRoIGQ9Ik0xIDE4djE2cTEwIDAgMTkgNm0yMy0yMnYxNnEtMTAgMC0xOSA2IiBzdHJva2U9IiNmZmYiIHN0cm9rZS13aWR0aD0iMS41Ii8+Cjwvc3ZnPg==">
+<link rel="preload" as="style" href="guide.css?v=3.9.1">
+</head><body>
+<!-- 3.8: first paint while the local datasets load -->
+<style>
+#boot38{position:fixed;inset:0;display:grid;place-content:center;justify-items:center;text-align:center;background:radial-gradient(ellipse at 50% 57%,#181611 0%,#070707 35%,black 75%);z-index:2147483000;color:#fff;transition:opacity .28s;pointer-events:none;font:600 21px/1.35 Inter,"Segoe UI",sans-serif;letter-spacing:-.7px}
+#boot38 .orbit38{position:relative;width:104px;height:104px;display:grid;place-items:center;margin-bottom:15px;border:1px solid #ffffff16;border-radius:50%}
+#boot38 .orbit38:after{content:"";position:absolute;inset:-1px;border:1px solid transparent;border-top-color:#efdaaf;border-radius:50%;animation:round38 1.12s linear infinite}
+#boot38 .orbit38 svg{width:53px;height:53px;animation:bright38 1s ease-in-out infinite alternate}
+#boot38 b{color:#efdaaf}#boot38 small{font:12px/1.5 "Segoe UI",sans-serif;color:#b0aa9e;letter-spacing:.06em;margin-top:7px}
+#boot38.done38{opacity:0}
+@keyframes round38{to{transform:rotate(360deg)}}
+@keyframes bright38{from{opacity:.5;transform:scale(.93)}to{opacity:1;transform:scale(1.04)}}
+@media(prefers-reduced-motion:reduce){#boot38,#boot38 *:after,#boot38 *{animation:none!important;transition:none}}
+</style>
+<div id="boot38" role="status"><div class="orbit38"><svg class="mark38" width="36" height="36" viewBox="0 0 44 44" fill="none" aria-hidden="true">
+ <path fill="currentColor" d="M4 13.5Q12 13.5 20.5 19V37Q12 31 4 31ZM40 13.5Q32 13.5 23.5 19V37Q32 31 40 31Z"/>
+ <path d="M22 1Q23 8 30 9Q23 10 22 17Q21 10 14 9Q21 8 22 1Z" fill="#f3d6a2"/>
+ <path d="M1 18v16q10 0 19 6m23-22v16q-10 0-19 6" stroke="currentColor" stroke-width="1.5"/>
+</svg></div><span>Guide Book <b>14</b></span><small>Загрузка справочника</small></div>
+<script>
+(function(){
+ const node=document.getElementById('boot38');
+ if(/^#(?:brew|\/?med(?:\/|$))/.test(location.hash)){node.remove();return}
+ try{if(JSON.parse(localStorage.getItem('chemistry.ss14.ru.v1'))?.motion===false)node.querySelector('.orbit38').remove()}catch{}
+ node.dataset.since=performance.now();
+ window.addEventListener('load',()=>{if(!document.getElementById('sky38'))node.remove()},{once:true})
+})();
+</script>
+<link rel="stylesheet" href="guide.css?v=3.9.1">
+<script defer src="content.js?v=3.9.1"></script>
+<script defer src="config.js?v=3.9.1"></script>
+<script defer src="catalog.js?v=3.9.1"></script>
+<script defer src="bridge.js?v=3.9.1"></script>
+<link rel="stylesheet" href="bridge.css?v=3.9.1">
+<script defer src="guide.js?v=3.9.1"></script>
+<noscript><style>#boot38{display:none}</style>Для работы справочника включите JavaScript.</noscript>
+</body></html>

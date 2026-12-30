@@ -1,0 +1,7 @@
+Корпоративный закон · https://wiki.deadspace14.net/Корпоративный_Закон
+https://wiki.deadspace14.net/images/f/fd/KZ.png
+Участники вики МК14 · https://creativecommons.org/licenses/by-nc-sa/4.0/
+Unmodified sprites. Source: https://github.com/dead-space-server/dead-space-14/tree/447d25f7c73bf97b70e3cc3420edf1058847d60f/Resources
+Textures/Objects/Weapons/Guns/Battery/temp_gun.rsi/base.png | CC-BY-SA-3.0 | Taken from tgstation at https://github.com/tgstation/tgstation/commit/b98afcd1400b0f398bf1322b2b20de57ccf7bb0c and modified by Flareguy. equipped-BACKPACK, equipped-SUITSTORAGE, inhand-left and inhand-right states modified by Flareguy using ion rifle states
+Textures/_DeadSpace/Objects/Weapons/Guns/Launchers/rpg70.rsi/icon.png | CC-BY-SA-3.0 | Created by sastr. (discord) for Space Station 14 server Мёртвый Космос
+CC-BY-SA-3.0 https://creativecommons.org/licenses/by-sa/3.0/

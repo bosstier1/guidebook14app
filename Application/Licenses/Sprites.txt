@@ -1,0 +1,1390 @@
+Спрайты предметов · Dead Space 14 / Space Station 14
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082
+В справочнике показан первый кадр. Применены игровые слои и оттенки, для ёмкостей цвет жидкости передан приближённо. Каждый набор графики сохраняет собственную лицензию. Обозначения пяти предметов с особыми условиями заменены значками Lucide.
+
+
+Clothing/Shoes/Misc/lizard-slippers.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Ducky Slippers base taken from ParadiseSS13 at commits https://github.com/ParadiseSS13/Paradise/commit/27edf99e063a31b87cab66c1e29e481ff6a4d88a, Lizard Plushie taken from tgstation at commit https://github.com/tgstation/tgstation/commit/b4f25333593f2550c6bf578d1a03aa9817b7a8fc, sprites by momochitters
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Clothing/Shoes/Misc/lizard-slippers.rsi
+ClothingShoeSlippersLizard
+
+Mobs/Aliens/slimes.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from the tgstation at https://github.com/tgstation/tgstation/blob/bb89e65aebb14d6ba0ce7fc43363fbc3f1279e79/icons/mob/simple/slimes.dmi, states blue_adult_slime, blue_adult_slime_dead, green_adult_slime, green_adult_slime_dead, yellow_adult_slime, yellow_adult_slime_dead respited by ss14nekow (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Aliens/slimes.rsi
+MaterialSmileExtract
+
+Mobs/Animals/bee.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/53d1f1477d22a11a99c6c6924977cd431075761b
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Animals/bee.rsi
+MobBee
+
+Mobs/Animals/butterfly.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/53d1f1477d22a11a99c6c6924977cd431075761b
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Animals/butterfly.rsi
+MobButterfly
+
+Mobs/Animals/cockroach.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/53d1f1477d22a11a99c6c6924977cd431075761b
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Animals/cockroach.rsi
+MobCockroach, MobGlockroach
+
+Mobs/Animals/hamster.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Created by brainfood# 7460, hamster-0 resprite by RamZ (discord), inhands resprited by Vermidia.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Animals/hamster.rsi
+MobHamster
+
+Mobs/Animals/mothroach/moproach.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from fulpstation at https://github.com/fulpstation/fulpstation/commit/edb232b692ec9f356ec554ea1971da552b9bc447. 'mothroach-moving' by MilenVolf, all edited by lzk228
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Animals/mothroach/moproach.rsi
+MobMoproach
+
+Mobs/Animals/mothroach/mothroach.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from fulpstation at https://github.com/fulpstation/fulpstation/commit/edb232b692ec9f356ec554ea1971da552b9bc447. 'mothroach-moving' by MilenVolf
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Animals/mothroach/mothroach.rsi
+MobMothroach
+
+Mobs/Animals/mouse.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/e15c63d100db65eaaa5231133b8a2662ff439131#diff-8dd94e19fdb2ff341b57e31bce101298, modified by Vermidia and edited by fedod01.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Animals/mouse.rsi
+MobMouse, MobMouseCancer
+
+Mobs/Animals/snail.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Created by Kezu (discord) & IProduceWidgets (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Animals/snail.rsi
+MobSnail, MobSnailMoth
+
+Mobs/Ghosts/revenant.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/tgstation/tgstation/blob/f80e7ba62d27c77cfeac709dd71033744d0015c4/icons/mob/mob.dmi, inhand sprites by TiniestShark (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Ghosts/revenant.rsi
+Ectoplasm
+
+Mobs/Pets/hamlet.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Created by brainfood# 7460, hamlet resprite by RamZ (discord), inhands made by Vermidia
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Pets/hamlet.rsi
+MobHamsterHamlet
+
+Mobs/Species/Human/organs.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+brain, ears, eyeball-l, eyeball-r, heart-on, heart-off, kidney-l, kidney-r, liver, lung-l, lung-r, stomach, tongue, taken from /tg/station 13 at https://github.com/tgstation/tgstation/commit/c4b7f3c41b6742aca260fe60cc358a778ba9b8c8 | appendix, appendix-inflamed, muscle, nerve, vessel taken from CEV-Eris at https://github.com/discordia-space/CEV-Eris/commit/476e374cea95ff5e8b1603c48342bf700e2cd7af | inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Species/Human/organs.rsi
+OrganAnimalHeart, OrganAnimalKidneys, OrganAnimalLiver, OrganAnimalLungs, OrganAnimalRuminantStomach, OrganDwarfHeart, OrganDwarfLiver, OrganFelinidEyes, OrganHumanAppendix, OrganHumanEars, OrganRatLungs, OrganRatStomach
+
+Mobs/Species/Slime/organs.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Sprited by Nimfar11 (Github) for Space Station 14, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Species/Slime/organs.rsi
+OrganSlimeLungs, OrganSlimesLungs, SentientSlimeCore
+
+Mobs/Species/Vox/organs.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation and cev-eris at https://github.com/tgstation/tgstation/commit/c4b7f3c41b6742aca260fe60cc358a778ba9b8c8 and https://github.com/discordia-space/CEV-Eris/commit/476e374cea95ff5e8b1603c48342bf700e2cd7af, inhands by mubururu_ (github) Originally from Paradise station, updated and edited for SS14 by MissKay1994 (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Mobs/Species/Vox/organs.rsi
+OrganVoxEyes, OrganVoxTongueA
+
+Objects/Consumable/Drinks/beer_can.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Github #DrMelon. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/beer_can.rsi
+DrinkBeerCan
+
+Objects/Consumable/Drinks/changelingsting.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/f7aa28fd4b4d0386c3393d829681ebca526f1d2d/icons/obj/drinks.dmi. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/changelingsting.rsi
+DrinkChangelingStingCan
+
+Objects/Consumable/Drinks/cola.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi, inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/cola.rsi
+DrinkColaCan
+
+Objects/Consumable/Drinks/dr_gibb.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/dr_gibb.rsi
+DrinkDrGibbCan
+
+Objects/Consumable/Drinks/energy_drink.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/energy_drink.rsi
+DrinkEnergyDrinkCan
+
+Objects/Consumable/Drinks/fourteen_loko.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/fourteen_loko.rsi
+DrinkFourteenLokoCan
+
+Objects/Consumable/Drinks/ice_tea_can.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/tgstation/tgstation/blob/e10fd978b89bbc951d3f3546426aa7e4191c6967/icons/obj/drinks/soda.dmi
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/ice_tea_can.rsi
+DrinkIcedTeaCan
+
+Objects/Consumable/Drinks/lemon-lime-cranberry.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi; modified by AugustSun. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/lemon-lime-cranberry.rsi
+DrinkLemonLimeCranberryCan
+
+Objects/Consumable/Drinks/lemon-lime.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/lemon-lime.rsi
+DrinkLemonLimeCan
+
+Objects/Consumable/Drinks/purple_can.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/purple_can.rsi
+DrinkGrapeCan
+
+Objects/Consumable/Drinks/pwrgame.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/70ccd0f2305286a1312425a85365881fac16fcac. Modified by potato1234x (github) for SS14. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/pwrgame.rsi
+DrinkPwrGameCan
+
+Objects/Consumable/Drinks/robustnukie.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Sprite made by discord:kuro_0001 (388673708753027083)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/robustnukie.rsi
+DrinkNukieCan
+
+Objects/Consumable/Drinks/rootbeer.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi (EDITED BY Plasmaguy#6148 [Discord, liable to change] / jrjr3000 [Steam]). Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/rootbeer.rsi
+DrinkRootBeerCan
+
+Objects/Consumable/Drinks/shamblersjuice.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/70ccd0f2305286a1312425a85365881fac16fcac. Modified by potato1234x (github) for SS14. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/shamblersjuice.rsi
+DrinkShamblersJuiceCan
+
+Objects/Consumable/Drinks/sodawater.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/sodawater.rsi
+DrinkSodaWaterCan
+
+Objects/Consumable/Drinks/sol_dry.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Modified from https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi, Sol Dry from /tg/. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/sol_dry.rsi
+DrinkSolDryCan
+
+Objects/Consumable/Drinks/space-up.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/space-up.rsi
+DrinkSpaceUpCan
+
+Objects/Consumable/Drinks/space_mountain_wind.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/space_mountain_wind.rsi
+DrinkSpaceMountainWindCan
+
+Objects/Consumable/Drinks/starkist.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/starkist.rsi
+DrinkStarkistCan
+
+Objects/Consumable/Drinks/tonic.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/tonic.rsi
+DrinkTonicWaterCan
+
+Objects/Consumable/Drinks/wine_can.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Github #DrMelon. Inhands by Tiniest Shark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Drinks/wine_can.rsi
+DrinkWineCan
+
+Objects/Consumable/Food/ingredients.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation and baystation and modified by potato1234x at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24 and https://github.com/Baystation12/Baystation12/commit/a6067826de7fd8f698793f6d84e6c2f1f9b1f188. Tofu and tofu-slice were created by Discord user rosysyntax#6514. Chevrelog and chevredisk created by Github user deathride58, tortilladough tortillaflat and tortillaslice added by Phunny, butter-slice and croissant-raw taken from tgstation at commit https://github.com/tgstation/tgstation/commit/7ffd61b6fa6a6183daa8900f9a490f46f7a81955, cotton made by mlexf (discord 1143460554963427380). Croissant-raw-cotton, cotton-dough-slice and cotton-dough-rope by JuneSzalkowska, cloth-box by Janet Blackquill <uhhadd@gmail.com> 2024. Cheese wedge inhand by Orsoniks. Opened variants of olive oil, mayo and cornmeal, flour, rice and sugar bags by korczoczek, based on the unopened sprites
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Food/ingredients.rsi
+FoodButter, FoodCakeBatter, FoodCannabisButter, FoodCheese, FoodChevre, FoodDough, FoodDoughCornmeal, FoodDoughCotton, FoodDoughPie, FoodDoughTortilla, FoodTofu, ReagentContainerAmatoxin, ReagentContainerCornmeal, ReagentContainerCornmealSmall, ReagentContainerFlour, ReagentContainerFlourSmall, ReagentContainerMayo, ReagentContainerOliveoil, ReagentContainerRice, ReagentContainerRiceSmall, ReagentContainerSugar, ReagentContainerSugarSmall
+
+Objects/Consumable/Food/meat.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation and modified by Swept, potato1234x and deltanedas at https://github.com/tgstation/tgstation/commit/40d75cc340c63582fb66ce15bf75a36115f6bdaa, snail by IproduceWidgets (github) and Kezu (discord), anomalymeat/cooked by august-sun, dragoncutlet, dragoncutlet_veins, dragoncutlet-cooked and dragon-cooked by JuneSzalkowska (discord), raw and cooked patty taken from tgstation at https://github.com/tgstation/tgstation/commit/b83c7deee4c91df4de130db242facce20308aa8a. A lot of inhands by Orsoniks.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Food/meat.rsi
+FoodMeat, FoodMeatAnomaly, FoodMeatAnomalyCooked, FoodMeatBacon, FoodMeatBaconCooked, FoodMeatBear, FoodMeatBearCooked, FoodMeatBearCutlet, FoodMeatBearCutletCooked, FoodMeatChicken, FoodMeatChickenCooked, FoodMeatChickenCutlet, FoodMeatChickenCutletCooked, FoodMeatChickenFried, FoodMeatChickenFriedVox, FoodMeatClown, FoodMeatCooked, FoodMeatCorgi, FoodMeatCrab, FoodMeatCrabCooked, FoodMeatCutlet, FoodMeatCutletCooked, FoodMeatDragon, FoodMeatDragonCooked, FoodMeatDragonCutlet, FoodMeatDragonCutletCooked, FoodMeatDuck, FoodMeatDuckCooked, FoodMeatDuckCutlet, FoodMeatDuckCutletCooked, FoodMeatFish, FoodMeatGoliath, FoodMeatGoliathCooked, FoodMeatHuman, FoodMeatLizard, FoodMeatLizardCooked, FoodMeatLizardCutlet, FoodMeatLizardCutletCooked, FoodMeatMeatball, FoodMeatMeatballCooked, FoodMeatNecro, FoodMeatPatty, FoodMeatPattyCooked, FoodMeatPenguin, FoodMeatPenguinCooked, FoodMeatPenguinCutlet, FoodMeatPenguinCutletCooked, FoodMeatPlant, FoodMeatRat, FoodMeatRotten, FoodMeatRouny, FoodMeatRounyCooked, FoodMeatSalamiSlice, FoodMeatSlime, FoodMeatSnail, FoodMeatSnailCooked, FoodMeatSnake, FoodMeatSpider, FoodMeatSpiderCutlet, FoodMeatSpiderCutletCooked, FoodMeatSpiderLeg, FoodMeatSpiderlegCooked, FoodMeatWheat, FoodMeatXeno, FoodMeatXenoCutlet, FoodMeatXenoCutletCooked
+
+Objects/Consumable/Food/salami.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation and modified by Velcroboy at https://github.com/tgstation/tgstation/commit/40d75cc340c63582fb66ce15bf75a36115f6bdaa
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Food/salami.rsi
+FoodMeatSalami
+
+Objects/Consumable/Food/snacks.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, chinese from paradise, ticket by peptide, cnds-trash based on boritos-trash and syndicakes modified by potato1234x, ramen from https://github.com/discordia-space/CEV-Eris/raw/f7aa28fd4b4d0386c3393d829681ebca526f1d2d/icons/obj/drinks.dmi. Some inhands by Orsoniks, resprite nutribrick&mrebrownie include inhands by mutemaid (Discord/GitHub-for ss14 server Мёртвый Космос).
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Food/snacks.rsi
+FoodSnackChocolateBar
+
+Objects/Consumable/Smokeables/Cannabis/blunt.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Adapted from tgstation at commit https://github.com/tgstation/tgstation/commit/bfc9c6ba8126ee8c41564d68c4bfb9ce37faa8f8 | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157d edited by Floofers
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Smokeables/Cannabis/blunt.rsi
+Blunt, BluntRainbow
+
+Objects/Consumable/Smokeables/Cannabis/joint.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/bfc9c6ba8126ee8c41564d68c4bfb9ce37faa8f8 | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157d edited by Floofers
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Smokeables/Cannabis/joint.rsi
+Joint, JointRainbow, JointTritium
+
+Objects/Consumable/Smokeables/Cigarettes/cigarette.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/bfc9c6ba8126ee8c41564d68c4bfb9ce37faa8f8 | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157d | vox version made by Kittygyat
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Smokeables/Cigarettes/cigarette.rsi
+Cigarette, CigaretteArithrazine, CigaretteBanana, CigaretteBbqSauce, CigaretteBicaridine, CigaretteBlackPepper, CigaretteCapsaicinOil, CigaretteDermaline, CigaretteDexalin, CigaretteDylovene, CigaretteFrezon, CigaretteHaloperidol, CigaretteIron, CigaretteLaughter, CigaretteLicoxide, CigaretteLipolicide, CigaretteMold, CigaretteNutriment, CigaretteOmnizine, CigarettePhlogiston, CigaretteRadium, CigaretteRobustHarvest, CigaretteSaline, CigaretteSodiumPolyacrylate, CigaretteSyndicate, CigaretteTricordrazine, CigaretteWeldingFuel
+
+Objects/Consumable/Smokeables/Cigars/cigar-gold.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/bfc9c6ba8126ee8c41564d68c4bfb9ce37faa8f8. lit-equipped-MASK-vox & unlit-equipped-MASK-vox states taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/4638130fab5ff0e9faa220688811349d3297a33e | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157d
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Smokeables/Cigars/cigar-gold.rsi
+CigarGold
+
+Objects/Consumable/Smokeables/Cigars/cigar.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/bfc9c6ba8126ee8c41564d68c4bfb9ce37faa8f8. lit-equipped-MASK-vox & unlit-equipped-MASK-vox states taken from /vg/station at commit https://github.com/vgstation-coders/vgstation13/commit/4638130fab5ff0e9faa220688811349d3297a33e | vulpkanin version taken from Paradise station at https://github.com/ParadiseSS13/Paradise/commit/f0fa4e1fd809482fbc104a310aa34cebf7df157d
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Consumable/Smokeables/Cigars/cigar.rsi
+Cigar
+
+Objects/Fun/Instruments/saxophone.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/vgstation-coders/vgstation13 at 8d9c91e19cb52713c7f7f1804c2b6f7203f8d331
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/Instruments/saxophone.rsi
+SaxophoneInstrument
+
+Objects/Fun/Plushies/bee.rsi
+CC-BY-NC-SA-3.0
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/e1142f20f5e4661cb6845cfcf2dd69f864d67432, equipped-HELMET and in-hand sprites drawn by Ubaser
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/Plushies/bee.rsi
+PlushieBee, PlushieRGBee
+
+Objects/Fun/Plushies/lizard.rsi
+CC-BY-NC-SA-3.0
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/e1142f20f5e4661cb6845cfcf2dd69f864d67432, plushie_lizard_inversed modified from plushie_lizard_mirrored by ArtisticRoomba, inhands and wearables by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/Plushies/lizard.rsi
+PlushieLizard, PlushieLizardInversed, PlushieRainbowLizard, PlushieSpaceLizard
+
+Objects/Fun/plushielizard_jobs/atmostech.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/atmostech.rsi
+PlushieLizardJobAtmospherictechnician
+
+Objects/Fun/plushielizard_jobs/bartender.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/bartender.rsi
+PlushieLizardJobBartender
+
+Objects/Fun/plushielizard_jobs/botanist.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/botanist.rsi
+PlushieLizardJobBotanist
+
+Objects/Fun/plushielizard_jobs/boxer.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/boxer.rsi
+PlushieLizardJobBoxer
+
+Objects/Fun/plushielizard_jobs/captain.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/captain.rsi
+PlushieLizardJobCaptain
+
+Objects/Fun/plushielizard_jobs/cargotech.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/cargotech.rsi
+PlushieLizardJobCargotechnician
+
+Objects/Fun/plushielizard_jobs/chaplain.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/chaplain.rsi
+PlushieLizardJobChaplain
+
+Objects/Fun/plushielizard_jobs/chef.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/chef.rsi
+PlushieLizardJobChef
+
+Objects/Fun/plushielizard_jobs/chemist.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/chemist.rsi
+PlushieLizardJobChemist
+
+Objects/Fun/plushielizard_jobs/chiefengineer.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/chiefengineer.rsi
+PlushieLizardJobChiefengineer
+
+Objects/Fun/plushielizard_jobs/clown.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/clown.rsi
+PlushieLizardJobClown
+
+Objects/Fun/plushielizard_jobs/cmo.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/cmo.rsi
+PlushieLizardJobChiefmedicalofficer
+
+Objects/Fun/plushielizard_jobs/detective.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/detective.rsi
+PlushieLizardJobDetective
+
+Objects/Fun/plushielizard_jobs/hop.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/hop.rsi
+PlushieLizardJobHeadofpersonnel
+
+Objects/Fun/plushielizard_jobs/hos.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/hos.rsi
+PlushieLizardJobHeadofsecurity
+
+Objects/Fun/plushielizard_jobs/janitor.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/janitor.rsi
+PlushieLizardJobJanitor
+
+Objects/Fun/plushielizard_jobs/lawyer.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/lawyer.rsi
+PlushieLizardJobLawyer
+
+Objects/Fun/plushielizard_jobs/librarian.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/librarian.rsi
+PlushieLizardJobLibrarian
+
+Objects/Fun/plushielizard_jobs/meddoctor.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/meddoctor.rsi
+PlushieLizardJobMedicaldoctor
+
+Objects/Fun/plushielizard_jobs/medintern.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/medintern.rsi
+PlushieLizardJobMedicalintern
+
+Objects/Fun/plushielizard_jobs/mime.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/mime.rsi
+PlushieLizardJobMime
+
+Objects/Fun/plushielizard_jobs/multiweh.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprites by seam_less (discord), multiweh from all job lizard plushies by ArtisticRoomba
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/multiweh.rsi
+PlushieLizardJobMultiweh
+
+Objects/Fun/plushielizard_jobs/musician.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/musician.rsi
+PlushieLizardJobMusician
+
+Objects/Fun/plushielizard_jobs/paramedic.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/paramedic.rsi
+PlushieLizardJobParamedic
+
+Objects/Fun/plushielizard_jobs/passenger.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/passenger.rsi
+PlushieLizardJobPassenger
+
+Objects/Fun/plushielizard_jobs/psychologist.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/psychologist.rsi
+PlushieLizardJobPsychologist
+
+Objects/Fun/plushielizard_jobs/qm.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/qm.rsi
+PlushieLizardJobQuartermaster
+
+Objects/Fun/plushielizard_jobs/rd.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/rd.rsi
+PlushieLizardJobResearchdirector
+
+Objects/Fun/plushielizard_jobs/reporter.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/reporter.rsi
+PlushieLizardJobReporter
+
+Objects/Fun/plushielizard_jobs/researchassistant.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/researchassistant.rsi
+PlushieLizardJobResearchassistant
+
+Objects/Fun/plushielizard_jobs/salvager.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/salvager.rsi
+PlushieLizardJobSalvagespecialist
+
+Objects/Fun/plushielizard_jobs/scientist.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/scientist.rsi
+PlushieLizardJobScientist
+
+Objects/Fun/plushielizard_jobs/seccadet.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/seccadet.rsi
+PlushieLizardJobSecuritycadet
+
+Objects/Fun/plushielizard_jobs/secofficer.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/secofficer.rsi
+PlushieLizardJobSecurityofficer
+
+Objects/Fun/plushielizard_jobs/serviceworker.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/serviceworker.rsi
+PlushieLizardJobServiceworker
+
+Objects/Fun/plushielizard_jobs/stationengi.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/stationengi.rsi
+PlushieLizardJobStationengineer
+
+Objects/Fun/plushielizard_jobs/technicalassistant.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/technicalassistant.rsi
+PlushieLizardJobTechnicalassistant
+
+Objects/Fun/plushielizard_jobs/warden.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/warden.rsi
+PlushieLizardJobWarden
+
+Objects/Fun/plushielizard_jobs/zookeeper.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+lizard job plushie sprite by seam_less (discord), inhand and helmet sprites by TiniestShark (Github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Fun/plushielizard_jobs/zookeeper.rsi
+PlushieLizardJobZookeeper
+
+Objects/Materials/Shards/crystal.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Made by brainfood1183 (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Materials/Shards/crystal.rsi
+ShardCrystalRandom
+
+Objects/Materials/Shards/shard.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/commit/b5b4edd4e46efc2ee2d3c1ce5aff82d80ddc461e
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Materials/Shards/shard.rsi
+ShardGlass, ShardGlassClockwork, ShardGlassPlasma, ShardGlassReinforced, ShardGlassUranium
+
+Objects/Materials/Sheets/glass.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24 clockwork glass sprited by MACMAN2003 and skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/72ef384db938dfef549413970258cda93d42dafb, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Materials/Sheets/glass.rsi
+SheetGlass, SheetPGlass1, SheetRGlass1, SheetRPGlass, SheetRUGlass, SheetUGlass
+
+Objects/Materials/Sheets/meaterial.rsi
+CC0-1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Created by EmoGarbage404 (github) for Space Station 14, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Materials/Sheets/meaterial.rsi
+MaterialSheetMeat
+
+Objects/Materials/Sheets/metal.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24 and skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/72ef384db938dfef549413970258cda93d42dafb, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Materials/Sheets/metal.rsi
+SheetBrass, SheetPlasteel, SheetPlastitanium, SheetSteel, SheetTitanium
+
+Objects/Materials/Sheets/other.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24  and skyrat-tg at https://github.com/Skyrat-SS13/Skyrat-tg/commit/72ef384db938dfef549413970258cda93d42dafb, plasma_2 & plasma_3 combined from plasma, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос, uranium made by Made by inspector_jeleshka (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Materials/Sheets/other.rsi
+SheetPaper, SheetPlasma, SheetPlastic, SheetPlastic1, SheetUranium, SheetUranium1
+
+Objects/Materials/ingots.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24, resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Materials/ingots.rsi
+IngotGold, IngotGold1, IngotSilver, IngotSilver1
+
+Objects/Materials/materials.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24 , bear pelt remade by Alekshhh, wood sprite modified by MisterMecky, wood_2 and wood_3 made by MisterMecky based on wood sprite, cardboard sprites made by MisterMecky, bananium, bananium_1 and peel made by brainfood1183 (github) for ss14. Pyrotton sprites are drawn by Ubaser, using the cotton material sprites as a base. Bananium, cardboard, corgihide, cloth, cotton, pyrotton, bones and durathread inhands by mubururu_ (github), resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос. Bananium peel's on-head sprite by FlipBrooke, based on the bananaium peel sprite.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Materials/materials.rsi
+Ash, MaterialBananium, MaterialCardboard, MaterialCloth, MaterialCotton, MaterialDiamond, MaterialFungalCloth2, MaterialFungalWood3, MaterialPyrotton, MaterialWoodPlank, TrashBananiumPeel
+
+Objects/Materials/ore.rsi
+CC-BY-NC-SA-3.0
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+silver, plasma taken from https://github.com/vgstation-coders/vgstation13 at commit f2ef221849675915a78fd92fe622c32ab740e085, spacequartz taken from https://github.com/goonstation/goonstation at commit b51daf824df46a3a1426475f982c09479818e522 and reshaded by Alekshhh, bananium; iron; gold; coal by Alekshhh, diamond at commit https://github.com/tgstation/tgstation/pull/78524, edited by TheShuEd. Inhands by mubururu_ (github). uranium made by Made by inspector_jeleshka (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Materials/ore.rsi
+BananiumOre, Coal, DiamondOre, GoldOre, PlasmaOre, Salt1, SilverOre, SteelOre, UraniumOre
+
+Objects/Materials/parts.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/c6e3401f2e7e1e55c57060cdf956a98ef1fefc24. Inhands by mubururu_ (github), resprite by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Materials/parts.rsi
+PartRodMetal
+
+Objects/Materials/silk.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Made by PixelTheKermit (github) for SS14. Inhands by mubururu_ (github).
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Materials/silk.rsi
+MaterialWebSilk
+
+Objects/Misc/flare.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/0f6496a55ceefa0f1bf1668fcef49b5182471695
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Misc/flare.rsi
+Flare
+
+Objects/Misc/reagent_fillings.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/a7215663648f4289d2446a1c82aec1c9a406310c
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Misc/reagent_fillings.rsi
+MaterialGunpowder
+
+Objects/Misc/spaceshroom.rsi
+CC0-1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Created by @UbaserB (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Misc/spaceshroom.rsi
+FoodSpaceshroom, FoodSpaceshroomCooked
+
+Objects/Power/power_cages.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Created by TheShuEd (github) for Space Station 14
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Power/power_cages.rsi
+PowerCageHigh, PowerCageMedium, PowerCageSmall
+
+Objects/Power/power_cells.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+sprites based on https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068. power cells edited by EmoGarbage404, potato edited by @Doru991
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Power/power_cells.rsi
+PowerCellAntiqueProto, PowerCellHigh, PowerCellHyper, PowerCellMedium, PowerCellMicroreactor, PowerCellPotato, PowerCellSmall, PowerCellSmallNuclear
+
+Objects/Specific/Chemistry/ampoule.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Made by Samuka-C (GitHub), Modified from vial.rsi
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Chemistry/ampoule.rsi
+XenoborgOilChemistryAmpoule
+
+Objects/Specific/Chemistry/bottle.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from cev-eris at https://github.com/discordia-space/CEV-Eris/blob/2b969adc2dfd3e9621bf3597c5cbffeb3ac8c9f0/icons/obj/chemical.dmi
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Chemistry/bottle.rsi
+ChemistryBottleAloxadone, ChemistryBottleAluminium, ChemistryBottleAmbuzol, ChemistryBottleAmbuzolPlus, ChemistryBottleArithrazine, ChemistryBottleBarozine, ChemistryBottleBicaridine, ChemistryBottleBruizine, ChemistryBottleCalcigen, ChemistryBottleCarbon, ChemistryBottleCelestin, ChemistryBottleCharcoal, ChemistryBottleChlorine, ChemistryBottleCognizine, ChemistryBottleCopper, ChemistryBottleCryoxadone, ChemistryBottleCryptobiolin, ChemistryBottleDermaline, ChemistryBottleDexalin, ChemistryBottleDexalinPlus, ChemistryBottleDiphenhydramine, ChemistryBottleDiphenylmethylamine, ChemistryBottleDoxarubixadone, ChemistryBottleDylovene, ChemistryBottleEZNutrient, ChemistryBottleEphedrine, ChemistryBottleEpinephrine, ChemistryBottleEthanol, ChemistryBottleEthyloxyephedrine, ChemistryBottleEthylredoxrazine, ChemistryBottleFerrolysin, ChemistryBottleFluorine, ChemistryBottleHaloperidol, ChemistryBottleHemostatin, ChemistryBottleHolywater, ChemistryBottleHydrogen, ChemistryBottleHyronalin, ChemistryBottleInaprovaline, ChemistryBottleInfectizine, ChemistryBottleInsuzine, ChemistryBottleIodine, ChemistryBottleIpecac, ChemistryBottleIron, ChemistryBottleKelotane, ChemistryBottleLacerinol, ChemistryBottleLaughter, ChemistryBottleLead, ChemistryBottleLeft4Zed, ChemistryBottleLeporazine, ChemistryBottleLipozine, ChemistryBottleLithium, ChemistryBottleMannitol, ChemistryBottleMercury, ChemistryBottleMorphine, ChemistryBottleMuteToxin, ChemistryBottleMycocline, ChemistryBottleMyoregen, ChemistryBottleNecrosol, ChemistryBottleNecrovir, ChemistryBottleNitrogen, ChemistryBottleNocturine, ChemistryBottleNotStableMutagenInfectorDead, ChemistryBottleOculine, ChemistryBottleOmnizine, ChemistryBottleOpporozidone, ChemistryBottleOsteogen, ChemistryBottleOxygen, ChemistryBottlePanacemycin, ChemistryBottlePax, ChemistryBottlePhalanximine, ChemistryBottlePhosphorus, ChemistryBottlePolypyryliumOligomers, ChemistryBottlePotassium, ChemistryBottlePotassiumIodide, ChemistryBottlePsicodine, ChemistryBottlePulpedBananaPeel, ChemistryBottlePuncturase, ChemistryBottlePyrazine, ChemistryBottleRadium, ChemistryBottleRobustHarvest, ChemistryBottleSaline, ChemistryBottleSeptomycin, ChemistryBottleSiderlac, ChemistryBottleSigynate, ChemistryBottleSilicon, ChemistryBottleSodium, ChemistryBottleStableMutagenInfectorDead, ChemistryBottleStellibinin, ChemistryBottleSugar, ChemistryBottleSulfur, ChemistryBottleSynaptizine, ChemistryBottleToxin, ChemistryBottleTranexamicAcid, ChemistryBottleTricordrazine, ChemistryBottleUltravasculine, ChemistryBottleUnstableMutagen, ChemistryBottleVirucidine
+
+Objects/Specific/Chemistry/jug.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Created by HoofedEar
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Chemistry/jug.rsi
+JugAluminium, JugBlood, JugCarbon, JugChlorine, JugCopper, JugDexPlusSaline, JugEthanol, JugFluorine, JugGold, JugHydrogen, JugIodine, JugIron, JugLithium, JugMercury, JugNitrogen, JugOxygen, JugPhosphorus, JugPlantBGone, JugPotassium, JugPunctTranex, JugPyraDerma, JugRadium, JugSilicon, JugSilver, JugSodium, JugSugar, JugSulfur, JugTrico, JugWater, JugWeldingFuel
+
+Objects/Specific/Chemistry/vial.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Drawn by Ubaser, taken inspiration by /tg/'s vials. icon_open edit by iaada(GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Chemistry/vial.rsi
+ArtifexiumChemistryVial, TerratosomochromolinChemistryVial, VestineChemistryVial
+
+Objects/Specific/Chemistry/vial_mini.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Drawn by Ubaser, taken inspiration by /tg/'s vials. Edited and shrunk by iaada(GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Chemistry/vial_mini.rsi
+ChlorineChemistryVial, PlasmaChemistryVial, RadiumChemistryVial
+
+Objects/Specific/Hydroponics/aloe.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/aloe.rsi
+FoodAloe
+
+Objects/Specific/Hydroponics/ambrosia_deus.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/bd870d649cc8ac9d8af2fbc046af4a79afb5ab28, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/ambrosia_deus.rsi
+FoodAmbrosiaDeus
+
+Objects/Specific/Hydroponics/ambrosia_vulgaris.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/ambrosia_vulgaris.rsi
+FoodAmbrosiaVulgaris
+
+Objects/Specific/Hydroponics/anomaly_berry.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Created by TheShuEd for Space Station 14, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/anomaly_berry.rsi
+FoodAnomalyBerry
+
+Objects/Specific/Hydroponics/apple.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/apple.rsi
+FoodApple
+
+Objects/Specific/Hydroponics/banana.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/6be7633abca9f1a51cab1020500cf0776ce78e5c, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub), On-head sprites by FlipBrooke,.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/banana.rsi
+BigBanana1, BigBananaMonkeyKing, FoodBanana, PlasticBanana, RuneChaosBanana, TrashBakedBananaPeel, TrashBananaPeelBig1
+
+Objects/Specific/Hydroponics/berries.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation: https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github), Growth, harvest, and dead sprites created by Chaoticaa (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/berries.rsi
+FoodBerries
+
+Objects/Specific/Hydroponics/blood_tomato.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13 at 1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/blood_tomato.rsi
+FoodBloodTomato
+
+Objects/Specific/Hydroponics/bloonion.rsi
+CC0-1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+Made by Thinbug for space station 14 :33
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/bloonion.rsi
+FoodBloonion
+
+Objects/Specific/Hydroponics/blue_pumpkin.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/5d507cfbad6f73d1beaba66d93f31f893adb3a84, modified by potato1234_x (github), inhands by mubururu_ (github), Growth, harvest, and dead created by Chaoticaa (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/blue_pumpkin.rsi
+FoodBluePumpkin
+
+Objects/Specific/Hydroponics/blue_tomato.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13 at 1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/blue_tomato.rsi
+FoodBlueTomato
+
+Objects/Specific/Hydroponics/bungo.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation: https://github.com/tgstation/tgstation/commit/b3399ffe39f9ace645123c98323c4832412cc641
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/bungo.rsi
+FoodBungo, FoodBungoPit
+
+Objects/Specific/Hydroponics/cabbage.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/b459ea3fdee965bdc3e93e7983ad7fa610d05c12#diff-3fdb6bdffec70eb17e6315b5cc5447b4cc73d39f583f077f064ad70f286138fa, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/cabbage.rsi
+FoodCabbage
+
+Objects/Specific/Hydroponics/cannabis.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f & dried recolored
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/cannabis.rsi
+LeavesCannabis, LeavesCannabisTritium
+
+Objects/Specific/Hydroponics/capfruit.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, redrawn by Ubaser, inhands by mubururu_ (github).
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/capfruit.rsi
+FoodFakeCapfruit
+
+Objects/Specific/Hydroponics/carrot.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/carrot.rsi
+FoodCarrot
+
+Objects/Specific/Hydroponics/chanterelle.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/chanterelle.rsi
+FoodMushroom
+
+Objects/Specific/Hydroponics/cherry.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068 and remade by RumiTiger, Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/cherry.rsi
+FoodCherry, TrashCherryPit
+
+Objects/Specific/Hydroponics/chili.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/chili.rsi
+FoodChiliPepper
+
+Objects/Specific/Hydroponics/chilly.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/b459ea3fdee965bdc3e93e7983ad7fa610d05c12, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/chilly.rsi
+FoodChillyPepper
+
+Objects/Specific/Hydroponics/cocoa.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13. produce-beans drawn by FillerVK, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/cocoa.rsi
+FoodCocoaBeans, FoodCocoaPod
+
+Objects/Specific/Hydroponics/corn.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, Growth, dead, harvest, and produce created by Chaoticaa (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/corn.rsi
+FoodCorn
+
+Objects/Specific/Hydroponics/cotton.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/e245d374b2976c73d0aff37cf4a443d2e75c2f57, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/cotton.rsi
+CottonBol
+
+Objects/Specific/Hydroponics/death_nettle.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/death_nettle.rsi
+DeathNettle
+
+Objects/Specific/Hydroponics/eggplant.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), produce modified from https://github.com/space-wizards/space-station-14/commit/484eb0bba44d3e014873e7d7026a99d7ba56f7b9#diff-5b9a7a38ef618b5f482f5baf4bb8db27dc87f9af7602d67cae9133e624aa3f91 by Chaoticaa (GitHub), Growth, harvest, and dead created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/eggplant.rsi
+FoodEggplant
+
+Objects/Specific/Hydroponics/extradimensional_orange.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068 and https://github.com/tgstation/tgstation/commit/ead6d8d59753ef033efdfad17f337df268038ff3 and modified by slarticodefast, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/extradimensional_orange.rsi
+FoodExtradimensionalOrange
+
+Objects/Specific/Hydroponics/fly_amanita.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, inhands by mubururu_ (github), produce created by Chaoticaa (GitHub), Growth stages, harvest, and dead modified by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/fly_amanita.rsi
+FoodFlyAmanita
+
+Objects/Specific/Hydroponics/galaxythistle.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/galaxythistle.rsi
+FoodGalaxythistle
+
+Objects/Specific/Hydroponics/garlic.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/9f2e55e83cb93e7124d06c705d1942dfec63c93a, produce created by Chaoticaa (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/garlic.rsi
+FoodGarlic
+
+Objects/Specific/Hydroponics/gatfruit.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/gatfruit.rsi
+FoodGatfruit
+
+Objects/Specific/Hydroponics/glasstle.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/glasstle.rsi
+FoodGlasstle
+
+Objects/Specific/Hydroponics/golden_apple.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/golden_apple.rsi
+FoodGoldenApple
+
+Objects/Specific/Hydroponics/grape.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/b459ea3fdee965bdc3e93e7983ad7fa610d05c12, Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands by mubururu_ (github), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/grape.rsi
+FoodGrape
+
+Objects/Specific/Hydroponics/holymelon.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/b459ea3fdee965bdc3e93e7983ad7fa610d05c12 and https://github.com/tgstation/tgstation/commit/ead6d8d59753ef033efdfad17f337df268038ff3 and modified by slarticodefast, inhands by mubururu_ (github), produce sprite modified by Chaoticaa (GitHub), Growth stages, harvest, and dead sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/holymelon.rsi
+FoodHolymelon, FoodHolymelonSlice
+
+Objects/Specific/Hydroponics/koibean.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f, Growth, harvest, and dead created by Chaoticaa (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/koibean.rsi
+FoodKoibean
+
+Objects/Specific/Hydroponics/laughin_pea.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/a5e6db8f99b436b643bd3b76fa131ac074dfd856 seed modified by potato1234_x (github) for ss14, inhands by mubururu_ (github), Growth, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/laughin_pea.rsi
+FoodLaughinPeaPod
+
+Objects/Specific/Hydroponics/lemon.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/lemon.rsi
+FoodLemon
+
+Objects/Specific/Hydroponics/lemoon.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken and resprite from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/lemoon.rsi
+FoodLemoon
+
+Objects/Specific/Hydroponics/lily.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a seed modified by potato1234_X (github) for ss14, equipped-HELMET taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e and changed hue, Harvest, and produce modified by Chaoticaa (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/lily.rsi
+FoodLily
+
+Objects/Specific/Hydroponics/lime.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/lime.rsi
+FoodLime
+
+Objects/Specific/Hydroponics/lingzhi.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/lingzhi.rsi
+FoodLingzhi
+
+Objects/Specific/Hydroponics/meatwheat.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068 and https://github.com/tgstation/tgstation/commit/ead6d8d59753ef033efdfad17f337df268038ff3 and modified by slarticodefast, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/meatwheat.rsi
+MeatwheatBushel
+
+Objects/Specific/Hydroponics/mimana.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/6be7633abca9f1a51cab1020500cf0776ce78e5c, inhands by mubururu_ (github). Mimana peel on-head sprite by FlipBrooke, based on the mimana item sprite.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/mimana.rsi
+FoodMimana, TrashMimanaPeel
+
+Objects/Specific/Hydroponics/nettle.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/nettle.rsi
+Nettle
+
+Objects/Specific/Hydroponics/oat.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from vgstation and modified by Swept at https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/oat.rsi
+OatBushel
+
+Objects/Specific/Hydroponics/onion.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/9b0c2e771e9d2442dd7d21c019b970c1299b5cf4, inhands by mubururu_ (github), slice modified from https://github.com/space-wizards/space-station-14/pull/3436/files#diff-65d1e265b787136da82b8e8b56ede11fdb879c31f9d14b4236d33a9a89d6a815 by Chaoticaa (GitHub), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/onion.rsi
+FoodOnion, FoodOnionSlice
+
+Objects/Specific/Hydroponics/onion_red.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/9b0c2e771e9d2442dd7d21c019b970c1299b5cf4, inhands by mubururu_ (github), seed modified from https://github.com/space-wizards/space-station-14/pull/23210/files#diff-6b89a02e399bc4dd9c50c16ad274a353a92c8a0f462083fab0c1e5045d957ad2 by Chaoticaa (GitHub), slice modified from https://github.com/space-wizards/space-station-14/pull/3436/files#diff-65d1e265b787136da82b8e8b56ede11fdb879c31f9d14b4236d33a9a89d6a815 by Chaoticaa (GitHub), Growth, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/onion_red.rsi
+FoodOnionRed, FoodOnionRedSlice
+
+Objects/Specific/Hydroponics/orange.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), seed.png modified from https://github.com/space-wizards/space-station-14/pull/23210/files#diff-1ee24e9bb4023f490a3f87c861b65e459bd3fda10e688471cdf72b8a8aab381b by Chaoticaa (github), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/orange.rsi
+FoodOrange
+
+Objects/Specific/Hydroponics/pea.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/a5e6db8f99b436b643bd3b76fa131ac074dfd856, inhands by mubururu_ (github), Growth, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/pea.rsi
+FoodPeaPod
+
+Objects/Specific/Hydroponics/pineapple.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/9b0c2e771e9d2442dd7d21c019b970c1299b5cf4, inhands by mubururu_ (github), slice.png modified from https://github.com/space-wizards/space-station-14/pull/31012/commits/f840c12356368798ab2dbe7de8232ed8181d29d6#diff-2ca7537b4a0f25517344be1d3a98d6cc33a3176c0af385bc5882b96d77afc64d by Chaoticaa (GitHub), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/pineapple.rsi
+FoodPineapple, FoodPineappleSlice
+
+Objects/Specific/Hydroponics/poppy.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a, equipped-HELMET taken from tgstation at commit https://github.com/tgstation/tgstation/commit/4f6190e2895e09116663ef282d3ce1d8b35c032e, Poppy produce and harvest sprites modified by Chaoticaa (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/poppy.rsi
+FoodPoppy
+
+Objects/Specific/Hydroponics/potato.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, dead, harvest, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/potato.rsi
+FoodPotato
+
+Objects/Specific/Hydroponics/pumpkin.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/blob/5d507cfbad6f73d1beaba66d93f31f893adb3a84/icons/obj/hydroponics/harvest.dmi, carved sprites by ps3moira, inhands by mubururu_ (github), Growth stages, dead, and harvest sprites created by Chaoticaa (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/pumpkin.rsi
+FoodPumpkin
+
+Objects/Specific/Hydroponics/pyrotton.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Drawn by Ubaser, using the cotton sprites as a base. inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/pyrotton.rsi
+PyrottonBol
+
+Objects/Specific/Hydroponics/rainbow_cannabis.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13 at 1dbcf389b0ec6b2c51b002df5fef8dd1519f8068 and modified by potato1234_x
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/rainbow_cannabis.rsi
+LeavesCannabisRainbow
+
+Objects/Specific/Hydroponics/rice.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/b459ea3fdee965bdc3e93e7983ad7fa610d05c12, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/rice.rsi
+RiceBushel
+
+Objects/Specific/Hydroponics/soybeans.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/BeeStation/BeeStation-Hornet/commit/bd870d649cc8ac9d8af2fbc046af4a79afb5ab28, produce modified from https://github.com/space-wizards/space-station-14/pull/13989/files#diff-a55f533faecbd8741098e25f259fa528683197ccc0e99a77f0f592a3ae2faa03 by Chaoticaa (GitHub), Growth, harvest, and dead created by Chaoticaa (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/soybeans.rsi
+FoodSoybeans
+
+Objects/Specific/Hydroponics/spacemans_trumpet.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/tgstation/tgstation/commit/40d89d11ea4a5cb81d61dc1018b46f4e7d32c62a seed modified by potato1234_X (github) for ss14, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/spacemans_trumpet.rsi
+FoodSpacemansTrumpet
+
+Objects/Specific/Hydroponics/sugarcane.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub), inhands modified by Prole0 (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/sugarcane.rsi
+Sugarcane
+
+Objects/Specific/Hydroponics/tea_plant.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/da3da71e29400c8c2879037ae8d74e690a6fe604, produce modified by potato1234x (github) for ss14
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/tea_plant.rsi
+LeavesTea, LeavesTeaDried
+
+Objects/Specific/Hydroponics/tobacco.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/696dfcc59c9e65e7bbe3923d1f7e880ea384783f
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/tobacco.rsi
+LeavesTobacco
+
+Objects/Specific/Hydroponics/tomato.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13 at 1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/tomato.rsi
+FoodTomato
+
+Objects/Specific/Hydroponics/watermelon.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/b459ea3fdee965bdc3e93e7983ad7fa610d05c12 and https://github.com/tgstation/tgstation/commit/ead6d8d59753ef033efdfad17f337df268038ff3, inhands by mubururu_ (github), slice.png modified from https://github.com/space-wizards/space-station-14/pull/14587/files#diff-3d6e5b157c429de7aa62396e8677d0a2fab073a2d6d6e796af4931cb8d979330 by Chaoticaa (GitHub), Growth stages, harvest, dead, and produce sprites Created by Chaoticaa (GitHub),
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/watermelon.rsi
+FoodWatermelon, FoodWatermelonSlice
+
+Objects/Specific/Hydroponics/wheat.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from https://github.com/vgstation-coders/vgstation13/commit/1dbcf389b0ec6b2c51b002df5fef8dd1519f8068, inhands by mubururu_ (github), Growth stages, harvest, dead, and produce sprites created by Chaoticaa (GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/wheat.rsi
+WheatBushel
+
+Objects/Specific/Hydroponics/world_pea.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at commit https://github.com/tgstation/tgstation/commit/ead6d8d59753ef033efdfad17f337df268038ff3 and modified by slarticodefast, inhands by mubururu_ (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Hydroponics/world_pea.rsi
+FoodWorldPeas
+
+Objects/Specific/Janitorial/soap.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation at https://github.com/tgstation/tgstation/commit/f8f4aeda930fcd0805ca4cc76d9bc9412a5b3428, resprited by semkagamez (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Janitorial/soap.rsi
+Soap, SoapDeluxe, SoapHomemade, SoapNT, SoapOmega, SoapSyndie
+
+Objects/Specific/Xenoarchaeology/artifact_fragments.rsi
+CC-BY-NC-SA-3.0
+https://creativecommons.org/licenses/by-nc-sa/3.0/
+Taken from goonstation at commit https://github.com/goonstation/goonstation/commit/8c9738746d1222a80dddff25af1bceda58bbccac and created by Flaborized.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Specific/Xenoarchaeology/artifact_fragments.rsi
+ArtifactFragment
+
+Objects/Tools/cable-coils.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation and modified by SweptWasTaken at commit https://github.com/tgstation/tgstation/commit/77608a9f46b06a46f0f6b1be061755f68cc255a3
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Tools/cable-coils.rsi
+CableApcStack, CableHVStack, CableMVStack
+
+Objects/Weapons/Bombs/ied.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Created by deltanedas (github) for SS14, icon and base based on cola sprite from cev-eris, Inhands by TiniestShark (github)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/Objects/Weapons/Bombs/ied.rsi
+FireBombEmpty
+
+_ADT/Objects/Consumable/Food/sausage.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Created by Adventure Times MRP
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_ADT/Objects/Consumable/Food/sausage.rsi
+ADTFoodSausageFried, ADTFoodSausageRaw
+
+_DeadSpace/Lavaland/AshWalkers/cactus.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation. Licensed under CC-BY-SA-3.0.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Lavaland/AshWalkers/cactus.rsi
+FoodLavalandCactus
+
+_DeadSpace/Lavaland/AshWalkers/ember.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation. Licensed under CC-BY-SA-3.0.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Lavaland/AshWalkers/ember.rsi
+FoodLavalandEmber
+
+_DeadSpace/Lavaland/AshWalkers/fish.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation. Licensed under CC-BY-SA-3.0.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Lavaland/AshWalkers/fish.rsi
+AshWalkerArmoredFish, AshWalkerFishCooked, AshWalkerLavaFish, AshWalkerSoulFish
+
+_DeadSpace/Lavaland/AshWalkers/inocybe.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation. Licensed under CC-BY-SA-3.0.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Lavaland/AshWalkers/inocybe.rsi
+FoodLavalandInocybe, FoodLavalandInocybeCooked
+
+_DeadSpace/Lavaland/AshWalkers/polypore.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation. Licensed under CC-BY-SA-3.0.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Lavaland/AshWalkers/polypore.rsi
+FoodLavalandPolypore
+
+_DeadSpace/Lavaland/AshWalkers/porcini.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Taken from tgstation. Licensed under CC-BY-SA-3.0.
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Lavaland/AshWalkers/porcini.rsi
+FoodLavalandPorcini, FoodLavalandPorciniCooked
+
+_DeadSpace/Mobs/Species/IPC/ipc_modules.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Created by Blue Dog Doc for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Mobs/Species/IPC/ipc_modules.rsi
+OrganIPCBattery, OrganIPCEyes, OrganIPCStatusModule, OrganIPCVoiceModule
+
+_DeadSpace/Mobs/Species/IPC/organs.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/tgstation/tgstation/blob/master/icons/obj/medical/organs/organs.dmi
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Mobs/Species/IPC/organs.rsi
+OrganIPCBrain, OrganIPCEars, OrganIPCHeart, OrganIPCKidneys, OrganIPCLiver, OrganIPCLungs, OrganIPCPositronic, OrganIPCStomach, OrganIPCTongue
+
+_DeadSpace/Mobs/Species/Vox/organs.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Made by mutemaid(discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Mobs/Species/Vox/organs.rsi
+OrganVoxBrain, OrganVoxHeart, OrganVoxKidneys, OrganVoxLiver
+
+_DeadSpace/Necromorfs/TheCircle/Mics/etc/jug.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Edited by whatston3
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Necromorfs/TheCircle/Mics/etc/jug.rsi
+JugTheCircleOmnizine
+
+_DeadSpace/Objects/Consumable/Drinks/baltica9.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://github.com/discordia-space/CEV-Eris/raw/9c980cb9bc84d07b1c210c5447798af525185f80/icons/obj/food.dmi. Inhands by Tiniest Shark (Github), edited  by mutemaid (Discord/GitHub)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Objects/Consumable/Drinks/baltica9.rsi
+DrinkBaltica9Can
+
+_DeadSpace/Objects/Consumable/Drinks/durfcan.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Made by Ma3xak2 Для сервера Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Objects/Consumable/Drinks/durfcan.rsi
+DrinkDurfCan
+
+_DeadSpace/Objects/Consumable/Food/ingredients.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Made by Ma3xak2 for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Objects/Consumable/Food/ingredients.rsi
+FoodMeatSmallBall
+
+_DeadSpace/Objects/Specific/Hydroponics/cactus.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+made by Sakento, sakent0 (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Objects/Specific/Hydroponics/cactus.rsi
+FoodCactus
+
+_DeadSpace/Objects/Specific/Hydroponics/cactus_bubble.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+made by Sakento, sakent0 (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Objects/Specific/Hydroponics/cactus_bubble.rsi
+FoodCactusBubble
+
+_DeadSpace/Objects/Specific/Hydroponics/cactus_coral.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+made by Sakento, sakent0 (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Objects/Specific/Hydroponics/cactus_coral.rsi
+FoodCactusCoral
+
+_DeadSpace/Objects/Specific/Hydroponics/mango.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+made by .teffy_ (discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Objects/Specific/Hydroponics/mango.rsi
+FoodMango
+
+_DeadSpace/Objects/Specific/Species/felinid.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+Made by QuizzyQuin
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Objects/Specific/Species/felinid.rsi
+Hairball
+
+_DeadSpace/Other/infector_gland.rsi
+CC-BY-SA-4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+Made by sumasshedshaya_mraz (discord)
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Other/infector_gland.rsi
+InfectorGland
+
+_DeadSpace/Sponsor/3eilado/iris_flower.rsi
+CC-BY-SA-3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+made by inspector_jeleshka (Discord) for Space Station 14 server Мёртвый Космос
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures/_DeadSpace/Sponsor/3eilado/iris_flower.rsi
+FoodIris3eilado
