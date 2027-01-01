@@ -1,0 +1,76 @@
+Параллаксы SS14 · Химия SS14 1.7
+Текстуры из Dead Space 14. Выбраны слои с пометкой CC0 1.0 в attributions.yml. Изображения упакованы в WebP. Под движение указателя и обзор справочника настроены глубина, скорость и яркость. Звёзды, планеты и освещение отрисованы отдельно.
+https://creativecommons.org/publicdomain/zero/1.0/
+https://github.com/dead-space-server/dead-space-14/tree/e59d722c8311a861582adc3937773cafc0a35082/Resources/Textures
+
+Parallaxes/AspidParallaxBG.png
+adapted from Screaming Brain Studios
+https://opengameart.org/content/seamless-space-backgrounds
+
+Parallaxes/KettleParallaxBG.png
+adapted from Screaming Brain Studios
+https://opengameart.org/content/seamless-space-backgrounds
+
+Parallaxes/KettleParallaxNeb.png
+adapted from Screaming Brain Studios
+https://opengameart.org/content/seamless-space-backgrounds
+
+Parallaxes/purple_nebula.png
+adapted from Screaming Brain Studios
+https://opengameart.org/content/seamless-space-backgrounds
+
+_Corvax/Parallax/AvriteParallaxBG.png
+adapted from Soluna Software
+https://opengameart.org/content/space-backgrounds-with-stars-and-nubular
+
+_Corvax/Parallax/AvriteParallaxNeb.png
+adapted from TheClicketyBoom
+https://opengameart.org/content/3-layer-parallax-star-and-nebula-field
+
+_Corvax/Parallax/DeltaParallaxBG.png
+adapted from TheClicketyBoom
+https://opengameart.org/content/3-layer-parallax-star-and-nebula-field
+
+_Corvax/Parallax/DeltaParallaxNeb.png
+adapted from TheClicketyBoom
+https://opengameart.org/content/3-layer-parallax-star-and-nebula-field
+
+_Corvax/Parallax/GlacierParallaxCloud.png
+Created by JustUser
+https://github.com/space-syndicate/space-station-14
+
+_Corvax/Parallax/GlacierParallaxCloud2.png
+Created by JustUser
+https://github.com/space-syndicate/space-station-14
+
+_Corvax/Parallax/GlacierParallaxLand.png
+Created by JustUser
+https://github.com/space-syndicate/space-station-14
+
+_Corvax/Parallax/GlacierParallaxPlasma.png
+Created by JustUser
+https://github.com/space-syndicate/space-station-14
+
+_Corvax/Parallax/GlacierParallaxShadow.png
+Created by JustUser
+https://github.com/space-syndicate/space-station-14
+
+_Corvax/Parallax/SillyOcean.png
+Created by TheShuEd
+https://github.com/space-syndicate/space-station-14/pull/1938
+
+_Corvax/Parallax/SillyOcean_Overlay.png
+Created by TheShuEd
+https://github.com/space-syndicate/space-station-14/pull/1938
+
+_Corvax/Parallax/SillyOcean_Overlay2.png
+Created by TheShuEd
+https://github.com/space-syndicate/space-station-14/pull/1938
+
+_DeadSpace/Parallaxes/TaipanParallaxBG.png
+adapted from Screaming Brain Studios by andrew_fenriz for SS14 server Мёртвый Космос
+https://opengameart.org/content/seamless-space-backgrounds
+
+_DeadSpace/Parallaxes/TaipanParallaxNeb.png
+adapted from Screaming Brain Studios by andrew_fenriz for SS14 server Мёртвый Космос
+https://opengameart.org/content/seamless-space-backgrounds
