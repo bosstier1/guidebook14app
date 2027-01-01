@@ -1,5 +1,0 @@
-﻿Спрайты модулей, плат и контактов • Guide Book 14
-Автор Blue Dog Doc, Space Station 14, сервер «Мёртвый Космос»
-CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
-https://github.com/dead-space-server/dead-space-14/tree/af70f7242db7cc1bf9e216e374e1c98063fcb870/Resources/Textures/_DeadSpace/Objects/Gizmo
-Использованы PNG наборов parts.rsi, combat.rsi, extensions.rsi, operator.rsi, boards.rsi, packages.rsi. Файлы встроены без правки пикселей и масштабируются при показе. Цвет, размеры модулей и положение контактов взяты из прототипов игры. Отображение печатной платы адаптировано для SVG. Композиции с этими спрайтами доступны под той же лицензией.

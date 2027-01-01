@@ -1,3 +1,0 @@
-on tick
-  show display1 "Свет " + str(read(lux1))
-end

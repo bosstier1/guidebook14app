@@ -1,6 +1,0 @@
-﻿Гизмосы • Guide Book 14
-Спрайты Blue Dog Doc для Space Station 14, сервер «Мёртвый Космос».
-Лицензия CC BY-SA 3.0
-https://creativecommons.org/licenses/by-sa/3.0/
-https://github.com/dead-space-server/dead-space-14/tree/472fe8fc74235bfbeadd5bb9f714c6e8f2903d2f/Resources/Textures/_DeadSpace/Objects/Gizmo
-Встроенные PNG из наборов RSI отображаются в масштабе. Для многоракурсных изображений показан первый кадр.

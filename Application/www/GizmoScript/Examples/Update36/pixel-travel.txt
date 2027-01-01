@@ -1,3 +1,0 @@
-on enter gate
-  travel deck
-end

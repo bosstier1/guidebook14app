@@ -1,3 +1,0 @@
-on start
-  pathto 9 5 10 10
-end

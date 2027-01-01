@@ -1,5 +1,0 @@
-include points
-
-on start
-  amount = bonus(5)
-end

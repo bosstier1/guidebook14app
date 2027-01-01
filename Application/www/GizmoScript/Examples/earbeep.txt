@@ -1,3 +1,0 @@
-on signal radio1
-  beep speaker1
-end

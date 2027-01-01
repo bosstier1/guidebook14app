@@ -1,3 +1,0 @@
-on press button1
-  out light1 1
-end

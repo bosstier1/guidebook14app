@@ -1,3 +1,0 @@
-on press button1
-  ok = siren("medical","security",6)
-end
