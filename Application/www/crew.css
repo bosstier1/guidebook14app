@@ -227,3 +227,32 @@ html.custom41.common40[data-theme] body #cards .card:hover{border-color:var(--u3
 
 html body #modal .prefs38 .palette41 input[type=color],html body #modal .prefs38 .palette41 input[type=text]{appearance:auto!important;width:100%!important;height:34px!important;min-width:0!important;border-radius:7px!important}html body #modal .prefs38 .palette41 input::before{display:none!important;content:none!important}html.custom41 #home20 .version38 b{background:var(--u5)!important}
 
+
+/* GZ-4 · снимок терминала */
+#gz #reader46{--read-accent:var(--user-accent,#efcf96);margin-bottom:14px;min-width:0}
+#gz #reader46 [hidden]{display:none!important}
+#gz #reader46 .readhead46,#gz #reader46 .result46,#gz #reader46 .readtools46{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#gz #reader46 .readhead46 h2{font-size:21px;margin:0 0 5px;letter-spacing:-.03em}
+#gz #reader46 .flow46{display:grid;grid-template-columns:1.25fr 1fr;gap:24px;margin-top:15px;align-items:start}
+#gz #reader46 .flow46>div{min-width:0}
+#gz #reader46 p{margin:0 0 12px;line-height:1.5}
+#gz #reader46 .readtools46{justify-content:flex-start;gap:6px;margin-top:9px}
+#gz #reader46 #drop46{display:grid;place-items:center;gap:8px;cursor:pointer;width:100%;padding:20px 10px;border:1px dashed color-mix(in srgb,var(--read-accent) 57%,transparent);background:color-mix(in srgb,var(--read-accent) 5%,transparent);border-radius:12px;font:inherit;color:inherit;white-space:normal;text-align:center}
+#gz #reader46 #drop46 b{display:flex;gap:9px;align-items:center;color:var(--read-accent);font-size:15px}
+#gz #reader46 #drop46 span{font-size:12px;line-height:1.7}
+#gz #reader46 #drop46:hover,#gz #reader46.drag46 #drop46{background:color-mix(in srgb,var(--read-accent) 12%,transparent);border-color:var(--read-accent)}
+#gz #reader46 kbd{padding:2px 5px;border:1px solid #8887;border-radius:4px}
+#gz #reader46 .result46{border-radius:12px;padding:12px 15px;margin:0 0 10px;background:#8881;border:1px solid #8884}
+#gz #reader46 output{font:700 42px/1.16 Consolas,monospace;display:block;color:var(--read-accent);user-select:text}
+#gz #reader46 button:disabled{opacity:.45;cursor:default}
+#gz #reader46 details{border-top:1px solid #8884;padding:10px 0;margin:0}
+#gz #reader46 summary{cursor:pointer;color:var(--read-accent);font-weight:600}
+#gz #reader46 textarea,#gz #reader46 input[type=text],#gz #reader46 #dump46{display:block;box-sizing:border-box;width:100%;min-width:0;max-width:100%;margin:6px 0 10px;resize:vertical;letter-spacing:0;white-space:pre;overflow:auto;color:inherit;background:#8881;border:1px solid #8886;border-radius:8px;padding:8px;font:14px/1.5 Consolas,monospace}
+#gz #reader46 label{display:block;margin:10px 0 0}
+#gz #reader46 #shot46{display:block;margin:14px auto 0;width:auto;max-width:100%;height:auto;border-radius:5px;image-rendering:pixelated}
+#gz #reader46 pre{white-space:pre-wrap;overflow-wrap:anywhere}
+#gz #reader46 #status46{font-size:13px}
+#gz #gztrainer .keys46{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;margin:10px 0}
+#gz #gztrainer .keys46 button{padding:6px 0;min-width:0;text-align:center;justify-content:center;font:600 14px/1.3 Consolas,monospace}
+@media(max-width:800px){#gz #reader46 .flow46{grid-template-columns:100%;gap:14px}#gz #reader46 .readtools46 button{font-size:12px}#gz #reader46 .result46{padding:9px 12px}}
+

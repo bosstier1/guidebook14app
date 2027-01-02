@@ -3442,9 +3442,336 @@ function uiPage(){
 
 
 const hx=n=>n.toString(16).toUpperCase(),addr=n=>hx(n).padStart(2,'0');
+// Local reader for the fixed-width Bedstead listing in the SS14 GZ-4 minigame.
+const gzOps46='MOV ADD SUB JGE ADD SUB ADD JGE SUB ADD SUB'.split(' ');
+const gzSizes46=[3,4,6,8,10,12];
+const gzDigits46='0123456789ABCDEF';
+function readScreen46({data,width:w,height:h}){
+ const chars=gzDigits46+'MOVSUJGTR',bytes=atob('DAeB4c7h+H4fh+H4dzh4HgMADAMAwPAMAwDAMAwDAMA8Dw/wf5z3P4cBwHD4cHAcDgP////w/8BwHAcDgOD4BwHAfh3+f5/gA4Pg+H5znO47jv//8DgOA4Dg//gOA4D/v+AcBwHAfh3Pc9/gD4cBwcDgOA/7h+H4fh3+f5/g/8BwHAcDgODgcBAEAQBAEAQAf7x/H4fh+Hf7x+H4fh3+f5/gf7x/H4fh+Hf8BwHAcDh4HgcADAeB4c7h+H4fh////h+H4fhw/7h+H4fh+H/7h+H4fh/+/7/gf5z3P4fgOA4DgOA4DgXPc9/g/7h+H4fh+H4fh+H4fh/////g//gOA4DgOA/7gOA4DgP////w//gOA4DgOA/7gOA4DgOA4DgA4fh+H8////7ft+H4fh+H4fhwf7x/H4fh+H4fh+H4fh3/f9/g4fh+H4fh+Hc5zhOE4eAwDAMAf5z3P4fgOAf4BwHAfh3+f5/g4fh+H4fh+H4fh+H4fh3Pc9/gAcBwHAcBwHAcBwHAfh3Pc9/gf5z3P4fgOA4DgOP4/h3/f9/w/8OA4DAMAwDAMAwDAMAwDAMA/7h+H4fh+H/7uO47jjuH4fhwDA+D4e5x8HwfB8Hcd7j4PgMAPA8Dw/D8DwPA8DwPA8P8/z/wP5/3/wcBwfD4PjgcDAP////w/9/3/AcDgeD4PgHAfB3+f4/gA4DgOD4/nO87zv//8DgOA4Dg/////wD/n/AcBwHAfB3/f8/gD4+D4eBwP4/7/sHwfB3+f4/g/9/3/AcDgYDAMDgOA4DgOA4AP5/3/wfB3/f5/nHwfB3+f4/gP5/3/wfB3/P8/wHAcDj4Pg8ADA+D4O5x8HwfB////B8HwfBw/7///wfB///7/sHwfB/+/7/gP5/3/wfAMAwDAMAwDB3/f8/g/7///wfB8HwfB8HwfB/////g/////wDAP4/7/sAwDAP////w/////wDAP4/7/sAwDAMAwDAAwfB8H+//83zfN8XwfB8HwfBwP5/3/wfB8HwfB8HwfB3/f8/gwfB8HwfB3HO47juPgOAwDAMAP5/3/wfAH4P4/gHAfB3+f4/gwfB8HwfB8HwfB8HwfB3/f8/gAcBwHAcBwHAcBwHAfB3/f8/gP5/3/wfAMAwDAMPw/B3/f8/w/9/3/DAMAwDAMAwDAMAwDAMA/7///wfB///7/swxjDsPw/BwDA+H+8/z8HgeB8H89/n+PgMAHj+D4HgeB4HgeB4HgeB4/z/wf7/8HAcBwHD4+Hg8DAMA///w///wHA8DwOD4PwHgfB8H/9/gA4Dg+P4/nOw7Dv//8DgOA4Dg///4A/7/v/AcBwHgfB8H/5/gD4+Hg8DwMA/7/4HgfB8H/9/g///wHA8DweDg8HgcBwHAcBwAf7/8HgeB8Hf7/8HgfB8H/9/gf7/8HgeB8Hf8/wHA8Hgefh8ADA+H+8/z8HgeB///+B4HgeBw/7/4HgeB4H/7/4HgeB4H///gf7/8HgCAIAgCAIAgHB8H/5/g/7/4HgeB4HgeB4HgeB4H///g///4AgCAIA/7+IAgCAIA///w///4AgCAIA/7+IAgCAIAgCAAgfz//jeN43jeB4HgeB4HgeBwf7/8HgeB4HgeB4HgfB8H/9/ggeB4HgeB8H85znOPgMAwDAMAf7/8HwDAMAf4/wHgfB8H/9/ggeB4HgeB4HgeB4HgfB8H/9/gAcBwHAcBwHAcBwHAfB8H/9/gf7/8HgCAIAgCAIPg/B8H/9/w///wwDAMAwDAMAwDAMAwDAMA/7/4HgeB4H/7+IwhiHoeg+BwDgfD8cbg8DwPA8D4Nxj8HwOAHgeP4/geB4HgeB4HgeB4///wPx/uDwMAwDD4fDwcDgMA///w///wDAcBgGD4PgDAPA+Df4/AAYBg+H49nG4bBv//8BgGAYBg///8AwD/P+AMAwDAPA+Df4/AD4fjwcDgMA/z/sDwPA+Df4/A///wDAcBgMDgeDwMAwDAMAwAPx/uDwPA+Df5/uDwPA+Df4/APx/uDwPA+Df8/wDAcBgMPw+ADgfD8cbg8DwPA////A8DwPAw/z/sDwPA8D/7/sDwPA8D/7/APx/uDwHAMAwDAMAwDA+Df4/A/7/sDwPA8DwPA8DwPA8D/7/A///8AwDAMA/7/sAwDAMA///w///8AwDAMA/7/sAwDAMAwDAAwPA/H//e87zvO8DwPA8DwPAwP5/uDwPA8DwPA8DwPA+Df4/AwPA8DwPA+DcYxjOPwfA4DgOAPx/uDwHAOAfw/gDAPA+Df4/AwPA8DwPA8DwPA8DwPA+Df4/AAMAwDAMAwDAMAwDAPA+Df4/APx/uDwHAMAwDAMHwfA+Df8/w///w4DgOA4DgOA4DgOA4DgOA/z/sDwPA8D/7/M4zzDsGwPAQDAeD8c7h8DwPA8D4dzj8HgMAHgeP4/geB4HgeB4HgeB4///wPx/uHwMAwHD4fDgcDgMA///w///wDAcDgMDwPgHAPA+Hf4/AAwDA8Hw7HM4zDP//8DAMAwDA///8AwD/P+AcAwDAPA+Hf4/ADwfDgcDgMA/z/sHwPA+Hf4/A///wDAcDgcDgcDgMAwDAMAwAPx/uHwPA+Hf5/uHwPA+Hf4/APx/uHwPA+Df8/wDAcDgcPg8ADAeD8c7h8DwPA////A8DwPAw/z/sHwPA8H/7/sHwPA8H/7/APx/uHwPAMAwDAMAwDA+Hf4/A/z/sHwPA8DwPA8DwPA8H/7/A///8AwDAMA/z/MAwDAMA///w///8AwDAMA/z/MAwDAMAwDAAwPA/P//e8zzPM8DwPA8DwPAwPx/uHwPA8DwPA8DwPA+Hf4/AwPA8DwPA+Hc4zDMPweAwDAMAPx/uHwPAOAfw/gHAPA+Hf4/AwPA8DwPA8DwPA8DwPA+Hf4/AAMAwDAMAwDAMAwDAPA+Hf4/APx/uHwPAMAwDAMPw/A+Df8/w///wwDAMAwDAMAwDAMAwDAMA/z/sHwPA8H/7/MwzjHMOwfAwDAOB8c7h8DwPA8D4dzh8DgMADgOA4/geA4DgOA4DgOB4///wPw/nH4MAwHD4PBgMDgOA///w///wDAcDgMDwPgHAPg3PP4/AAwDAcHw7HM4zjP//8DAMAwDA///+AwD/P+AcAwDAPA/Hf4/ADwPBgcDgOA/z/sHwPg3PP4/A///wDAcHgcDgMBgMAwDAMAwAPx/vH4Pg/Hf5/vH4Pg3PP4/APx/vH4Pg/Df8/wDAcDg8Pg8ADAOB8c7h8DwPA////g8DwPAw/z/uHwPA+H/7/sHwPA+P/7/APw/nH4PAMAwDAMAwDg/Hf4/A/z/uHwPA8DwPA8DwPA+P/7/A///+AwDAOA/z/MAwDAOA///w///+AwDAOA/z/MAwDAMAwDAAwPA8D//+8zzPM8DwPA8DwPAwPx/vH4PA8DwPA8DwPg3PP4/AwPA8DwPg/Hc4zDMPweAwDAMAPw/nH4PgPAfw/gHAPg3PP4/AwPA8DwPA8DwPA8DwPg3PP4/AAMAwDAMAwDAMAwDAPA3PP4/APw/nH4PAMAwDAMPw/g3DP8/w///wwDAMAwDAMAwDAMAwDAMA/z/uHwPA+H/7/MwzjHMOwfAwDAeD8c5hkDQNA0DYZzj8HgMADB8Pw/AMAwDAMAwDAMAw///wPx/mHQMAwGD4fDgcBgGAf9/wf9/wDAcDgMDwPAGANA2Hf4/AAwDA8HwbDMYxDH/f8DAMAwDAf9/0AQB/H+AcAwDANA2Hf4/ADwfDgMBgGAfx/GGQNA2Hf4/Af9/wDAcDgcDgcDgMAwDAMAwAPx/mHQNA2Hf4/HGQNA2Hf4/APx/mHQNA2Df8/wDAYDgMPg8ADAeD8c5hmDQNA3/f9A0DQNAwfx/kHQNA0Hf5/GGQNA0Hf5/APx/mHQNAEAQBAEAQBA2Hf4/Afx/kHQNA0DQNA0DQNA0Hf5/Af9/0AQBAEAfx/GAQBAEAf9/wf9/0AQBAEAfx/GAQBAEAQBAAQNh3vf9e0zTNM0DQNA0DQNAwPx/mHQNA0DQNA0DQNA2Hf4/AQNA0DQNA2Gc4zDMHweAwDAMAPx/mHQNAGAfw/AGANA2Hf4/AQNA0DQNA0DQNA0DQNA2Hf4/AAMAwDAMAwDAMAwDANA2Hf4/APx/mHQNAEAQBAEPQ9A2Df8/wf9/wwDAMAwDAMAwDAMAwDAMAfx/kHQNA0Hf5/G4ThHEMQZAwDAeD8c7h8DwPA8D4dzj8HgMAHgeP4/geB4HgeB4HgeB4///wPx/uHwMAwHD4fDgcDgMA///w///wDAcDgMDwPgHAPA+Hf4/AAwDA8Hw7HM4zDP//8DAMAwDA///8AwD/P+AcAwDAPA+Hf4/ADwfDgcDgMA/z/sHwPA+Hf4/A///wDAcDgcDgcDgMAwDAMAwAPx/uHwPA+Hf5/uHwPA+Hf4/APx/uHwPA+Df8/wDAcDgcPg8ADAeD8c7h8DwPA////A8DwPAw/z/sHwPA8H/7/sHwPA8H/7/APx/uHwPAMAwDAMAwDA+Hf4/A/z/sHwPA8DwPA8DwPA8H/7/A///8AwDAMA/z/MAwDAMA///w///8AwDAMA/z/MAwDAMAwDAAwPA/P//e8zzPM8DwPA8DwPAwPx/uHwPA8DwPA8DwPA+Hf4/AwPA8DwPA+Hc4zDMPweAwDAMAPx/uHwPAOAfw/gHAPA+Hf4/AwPA8DwPA8DwPA8DwPA+Hf4/AAMAwDAMAwDAMAwDAPA+Hf4/APx/uHwPAMAwDAMPw/A+Df8/w///wwDAMAwDAMAwDAMAwDAMA/z/sHwPA8H/7/MwzjHMOwfAwDAeD8c7h8DwPA8D4dzj8HgMAHgeP4/geB4HgeB4HgeB4/7/wPx/uHwMAwHD4fDgcDgMA///w///wDAcDgMDwPgHAPA+Hf4/AAwDA8Hw7HM4zDP//8DAMAwDA///8AwD/P+AcAwDAPA+Hf4/ADwfHgcDgMA/z/sHwPA+Hf4/A///wDAcDgcDgcDgMAwDAMAwAPx/uHwPA+Hf5/uHwPA+Hf4/APx/uHwPA+Df8/wDAcDgcPg8ADAeD8c7h8DwPA////A8DwPAw/z/sHwPA8H/7/sHwPA8H/7/APx/uHwPAMAwDAMAwDA+Hf4/A/z/sHwPA8DwPA8DwPA8H/7/A///8AwDAMA/z/MAwDAMA///w///8AwDAMA/z/MAwDAMAwDAAwPA/P//e8zzPM8DwPA8DwPAwPx/uHwPA8DwPA8DwPA+Hf4/AwPA8DwPA+Hc4zDMPweAwDAMAPx/uHwPAOAfw/gHAPA+Hf4/AwPA8DwPA8DwPA8DwPA+Hf4/AAMAwDAMAwDAMAwDAPA+Hf4/APx/uHwPAMAwDAMPw/A+Df8/w///wwDAMAwDAMAwDAMAwDAMA/z/sHwPA8H/7/MwzjHMOwfAw');
+ const variants=Array.from(chars,(_,c)=>Array.from({length:bytes.length/18/chars.length},(_,font)=>{
+  const k=18*(font*chars.length+c);
+  return Uint8Array.from({length:140},(_,j)=>bytes.charCodeAt(k+(j>>3))>>(7-j%8)&1)
+ }));
+ const mask=new Uint8Array(w*h),ref=Uint8Array.from(atob('AAAAE9LREgAAAAAAD8v//8oOAAAAC8P/5Ob/wgoAH8z/yx8gzf/LHuX/wwsAAAvF/+P//g4AAAAAEP/+//4AAAAAAAH//v/+AAAAAAAB//7//g4AAAAAD//+5v/CCgAAC8T/5CDM/8seH8z/yx8AC8T/5OX/wwoAAAAPy///yg4AAAAAABPS0hIAAAAAAACB//9+AAAAAAAAgf//fgAAAP///////34AAAC/v7/g//9+AAAAAAAAgf//fgAAAAAAAIH//34AAAAAAACB//9+AAAAAAAAgf//fgAAAAAAAIH//34AAAAAAACB//9+AAAAAAAAgf//fgAAACEhIZL//48hISH////////////9/////////////QAX1P/////TFgAX1P///////9MW1P/UFgAAF9X/0r+fEQAAAAAS//4AAAAAAAAAMP/+AAAAAAAAGuP/xgAAABTT////zBAAABHO////0hMAAA/K/9kXAAAAAAzF/+EeAAAAAADP/8gcAAAAAAAA//4lHBwcHBwcHP////////////7////////////+/////////////v////////////4AAAAAAAAAEf/+AAAAAAAAI9P/xwAAAAAAAef/wwoAAAAAAAH//hAAAAAAAf////4VAAAAAAH/////0RMAAAAAAAAY2v/OAAAAAAAAAB///unHIQAAAAAj//7C/+YzHBw05/+/Dsr////////JDQAS0v/////REgAAAAAAAAH//gAAAAAAAAAB//4AAAAAAAy86f/+AAAAACLO/+v//gAAACfn/74K//4AACHj/8UMAf/+AADe/8wPAAH//gAA//4TAAAB//4AAP///v7+/v///v3////////////+AAAAAAAB//4AAAAAAAAAAf/+AAAAAAAAAAH//gAAAAAAAAAB//4AAP////////////7////////////+//4AAAAAAAAAAP/+QEBAQEAlAAD/////////9kQAqqqqqqqqwf/1QAAAAAAAAAKl//MAAAAAAAAABv/+AAAAAAAAAAH//gAAAAAAAAAB//7/3CsAAAAALf/+tv/uQioqQ+//tArF////////wwoAENH/////0BAAAAAAE9L///4AAAAAD8v////+AAAAC8T/3BgAAAAAIMz/xxkAAAAAAOX/wwoAAAAAAAD//hAAAAAAAAAA/////////9MVAP//////////0RP//gAAAAAY2v/O//4AAAAAAB///v//IQAAAAAj//7C/+YzHBw05/+/Dsr////////JDQAS0v/////REgD////////////+/////////////gAAAAAAAAAT//4AAAAAAAAp1/+/AAAAAAAt7f+1BgAAAAAl6P+/CQAAAAAe4f/IDQAAAAAY2v/REgAAAAAA0v/ZFwAAAAAAAf/+HQAAAAAAAAH//gAAAAAAAAAB//4AAAAAAAAAAf/+AAAAAAAAAAH//gAAAAAAAAAV1P/////TFAAT0f///////88Szv/cGAAAGd3/zP//GQAAAAAb//7//yEAAAAAI//+z//bGAAAGN3/zRXT////////0hQV1P///////9IU0f/ZFwAAGNr/z//+HQAAAAAf//7//yEAAAAAI//+wv/mMxwcNOf/vw7K////////yQ0AEtL/////0RIAABXU/////9MUABPR////////zxLO/9wYAAAZ3f/M//8ZAAAAABv//v//IQAAAAAB//7P/9sYAAAAAf/+FNH//////////gAV1P////////4AAAAAAAAAE//+AAAAAAAADsr/4AAAAAAAItD/yBwAABwcNOf/vwkAAAH/////yA0AAAAB////0RIAAAAAAAAT0tITAAAAAAAPzP//yw8AAAAMxf/j5P/ECwAizv/JHR7K/80h6P++CQAACsD/5v/+DAAAAAAN//7//gAAAAAAAf/+//4AAAAAAAH//v///v7+/v7+//7////////////+//4AAAAAAAH//v/+AAAAAAAB//7//gAAAAAAAf/+//4AAAAAAAH//v/////////TFAD//////////88S//4AAAAAGd3/zP/+AAAAAAAb//7//gAAAAAAI//+//4AAAAAGN3/zf//////////0hT//////////9IU//4AAAAAGNr/z//+AAAAAAAf//7//gAAAAAAI//+//4cHBwcNOf/v///////////yQ3/////////0RIAABfU/////9MWABfU////////0xbU/9QWAAAX1P/S//4RAAAAABGfv//+AAAAAAAAAAD//gAAAAAAAAAA//4AAAAAAAAAAP/+AAAAAAAAAAD//gAAAAAAAAAA//4AAAAAAAAAAP//JQAAAAAm0PG9/+k5ISE56v+6DMj////////GDAAS0v/////REQD/////////0xUA///////////RE//+AAAAABja/87//gAAAAAAGP/+//4AAAAAAAH//v/+AAAAAAAB//7//gAAAAAAAf/+//4AAAAAAAH//v/+AAAAAAAB//7//gAAAAAAAf/+//4AAAAAACP//v/+HBwcHDTn/7///////////8kN/////////9ESAP////////////7////////////+//4AAAAAAAAAAP/+AAAAAAAAAAD//gAAAAAAAAAA//4AAAAAAAAAAP/////////+AAD//////////gAA//4AAAAAAAAAAP/+AAAAAAAAAAD//gAAAAAAAAAA//4cHBwcHBwcHP////////////7////////////+/////////////v////////////7//gAAAAAAAAAA//4AAAAAAAAAAP/+AAAAAAAAAAD//gAAAAAAAAAA//////////4AAP/////////+AAD//gAAAAAAAAAA//4AAAAAAAAAAP/+AAAAAAAAAAD//gAAAAAAAAAA//4AAAAAAAAAAP/+AAAAAAAAAAA='),c=>c.charCodeAt(0));
+ // Detect both light-on-dark and dark-on-light terminal themes.
+ function scan(light){
+  for(let j=0,i=0;j<mask.length;j++,i+=4){
+   const blue=data[i+2]>155&&data[i+2]-Math.max(data[i],data[i+1])>64;
+   const v=blue?Math.max(data[i],data[i+1]):(Math.max(data[i],data[i+1],data[i+2])*2+data[i]+data[i+1]+data[i+2])/5;
+   mask[j]=data[i+3]>120&&(light?v<146:v>113)?1:0
+  }
+  function ink(x,y,a,b){
+   for(let j=y*w+x;j<y*w+x+(b-y)*w;j+=w)
+    for(let i=j;i<j+a-x;i++)if(mask[i])return true;
+   return false
+  }
+  function intervals(x,a,y,b){
+   let top=-1;const spans=[];
+   for(let t=y;t<=b;t++){
+    if(t<b&&ink(x,t,a,t+1)){if(top<0)top=t}
+    else if(top>=0){spans.push([top,t]);top=-1}
+   }
+   return spans
+  }
+  function glyph(row,col,alphabet=gzDigits46){
+   const {x,y,b,p}=row;
+   const isolated=alphabet===gzDigits46;
+   let l=Math.max(0,Math.round(x+(col-(isolated ? .34 : .07))*p)),r=Math.round(x+(col+(isolated ? 1.18 : .92))*p);
+   if(isolated)r=Math.min(w,r);
+   if(r>w)return '?';
+   while(l<r&&!ink(l,y,l+1,b))l++;
+   while(l<r&&!ink(r-1,y,r,b))r--;
+   let top=y,bot=b;
+   while(top<bot&&!ink(l,top,r,top+1))top++;
+   while(top<bot&&!ink(l,bot-1,r,bot))bot--;
+   if(bot-top<.7*p||r-l<.24*p)return '?';
+   if(alphabet.length>1){
+    // Match contours in the strongest text channel, permitting subpixel shifts after resizing.
+    const bg=Math.max(0,x-Math.max(2,Math.round(p*.35)))+y*w;
+    let amplitude=0,ch=0;
+    for(let i=top;i<bot;i++)for(let j=l;j<r;j++)for(let k=0;k<3;k++){
+     const v=data[4*(i*w+j)+k]-data[4*bg+k];
+     if(Math.abs(v)>Math.abs(amplitude)){amplitude=v;ch=k}
+    }
+    if(Math.abs(amplitude)<60)return '?';
+    const scores=new Float32Array(16).fill(1e8);
+    const pix=(i,j)=>Math.min(255,Math.max(0,255*(data[4*(j*w+i)+ch]-data[4*bg+ch])/amplitude));
+    for(const dy of [0,-.38,.38])for(const dx of [0,-.45,.45]){
+     const s=new Float32Array(140);
+     for(let i=0;i<14;i++)for(let j=0;j<10;j++){
+      const X=Math.max(0,Math.min(w-2,l+(j+.5)*(r-l)/10-.5+dx)),Y=Math.max(0,Math.min(h-2,top+(i+.5)*(bot-top)/14-.5+dy));
+      const ix=Math.floor(X),iy=Math.floor(Y),u=X-ix,v=Y-iy;
+      s[i*10+j]=(1-v)*((1-u)*pix(ix,iy)+u*pix(ix+1,iy))+v*((1-u)*pix(ix,iy+1)+u*pix(ix+1,iy+1))
+     }
+     for(const c of alphabet){
+      const k=parseInt(c,16);let diff=0;
+      for(let j=0;j<140;j++)diff+=(s[j]-ref[140*k+j])**2;
+      scores[k]=Math.min(scores[k],diff/140)
+     }
+    }
+    // Bedstead's B has a solid vertical spine. An 8 has two recesses on the left.
+    if(alphabet.includes('8')&&alphabet.includes('B')&&Math.min(scores[8],scores[11])<10500){
+     let waist=0,edge=0,nw=0,ne=0;
+     for(let i=top;i<bot;i++){
+      const y=(i+.5-top)/(bot-top);
+      let strength=0;
+      for(let j=l;j<l+Math.max(1,Math.floor((r-l)*.19));j++)strength+=pix(j,i);
+      if(y<.10||y>.90||Math.abs(y-.5)<.07){edge+=strength;ne++}
+      if(Math.abs(y-.25)<.10||Math.abs(y-.75)<.10){waist+=strength;nw++}
+     }
+     const ratio=edge*nw/(waist*ne);
+     if(ratio<.55)scores[11]+=4000;
+     else if(ratio>.72)scores[8]+=4000;
+    }
+    const sorted=[...alphabet].sort((a,b)=>scores[parseInt(a,16)]-scores[parseInt(b,16)]);
+    const d=scores[parseInt(sorted[0],16)],diff=scores[parseInt(sorted[1],16)]-d;
+    return d<10800&&diff>850?sorted[0]:'?'
+   }
+   const sample=new Uint8Array(140);
+   for(let i=0;i<14;i++){
+    const yy=Math.floor(top+(i+.5)*(bot-top)/14);
+    for(let j=0;j<10;j++)sample[i*10+j]=mask[yy*w+Math.floor(l+(j+.5)*(r-l)/10)]
+   }
+   let best=141,next=141,out='?';
+   for(const c of alphabet){
+    let cost=141;
+    for(const v of variants[chars.indexOf(c)]){
+     let d=0;
+     for(let j=0;j<140&&d<cost;j++)d+=sample[j]^v[j];
+     if(d<cost)cost=d
+    }
+    if(cost<best){next=best;best=cost;out=c}else if(cost<next)next=cost
+   }
+   return best<=37&&next-best>=3?out:'?'
+  }
+  // Two wide spaces delimit the instruction, starting in column 6. R0 starts in column 14.
+  const rows=[];
+  for(let y=0;y<h;y++){
+   let prev=-1,end=0;
+   for(let i=y*w,limit=i+w;i<limit;){
+    while(i<limit&&mask[i])i++;
+    const start=i;
+    while(i<limit&&!mask[i])i++;
+    if(i===limit||i-start<18)continue;
+    const right=i-y*w, p=(right-end)/8;
+    if(prev>0&&p>=5&&p<=70&&i-start>4.5*p&&i-start<6.1*p&&end-prev>3.7*p&&end-prev<5.45*p){
+     const guess=right-14*p;
+     if(guess>=-p&&right+1.7*p<w&&!rows.some(q=>y>=q.y&&y<q.b&&Math.abs(q.x-guess)<p*2)){
+      const range=Math.round(p*1.8);
+      const left=Math.max(0,Math.round(guess-.48*p)),stop=Math.round(guess+2.35*p);
+      const line=intervals(left,stop,Math.max(0,y-range),Math.min(h,y+range)).find(([a,b])=>a<=y&&y<b);
+      if(line&&line[1]-line[0]>=p*.8&&line[1]-line[0]<p*1.6){
+       const [top,b]=line;
+       let x=left;while(x<stop&&!ink(x,top,x+1,b))x++;
+       const pitch=(right-x)/14;
+       const q={x,y:top,b,p:pitch};
+       if(pitch>=5&&x<stop&&glyph(q,0,'0')==='0'&&glyph(q,15,'0')==='0'&&glyph(q,14,'R')==='R'){
+        const op=['MOV','ADD','SUB','JGE','OUT'].find(s=>[...s].every((c,j)=>glyph(q,6+j,c)===c));
+        if(op){q.op=op;rows.push(q)}
+       }
+      }
+     }
+    }
+    prev=start-y*w;end=right
+   }
+  }
+  const idx=rows.map(r=>r.op).lastIndexOf('MOV');
+  if(idx<0)return null;
+  const first=rows[idx],near=rows.slice(idx).filter(q=>Math.abs(q.x-first.x)<first.p*.55&&Math.abs(q.p-first.p)<first.p*.1);
+  const last=near.findIndex(r=>r.op==='OUT');
+  if(last<0||last!==near.length-1||!gzSizes46.includes(near.length))return null;
+  const {x,p}=first;
+  const spacing=(near[last].y-first.y)/last;
+  if(near.some((q,i)=>Math.abs(q.y-first.y-i*spacing)>Math.max(2,p*.28))||spacing>p*2.65)return null;
+  const codes=near.map((row,i)=>{
+   const op=row.op;
+   if(i!==last&&op!==gzOps46[i])return '?';
+   const arg=glyph(row,op==='MOV'?20:18,op==='MOV'?'01234567':op==='JGE'?'456789ABC':'123456789');
+   const reg=addr(i)+'    '+op+'     R0';
+   if(op==='OUT')return reg;
+   if(op==='MOV')return reg+', [0'+arg+']';
+   return reg+', '+arg+(op==='JGE'?', '+addr(i+2):'')
+  });
+  const bottom=near[last].b;
+  let mem='',memBottom=bottom;
+  const col=Math.min(w,x+Math.round(2*p));
+  for(const [top,b] of intervals(x,col,bottom,Math.min(h,bottom+Math.round(18*p)))){
+   if(b-top<.8*p||b-top>1.6*p||x+26*p>w)continue;
+   const q={x,y:top,b,p};
+   if(glyph(q,0,'0')!=='0'||glyph(q,1,'0')!=='0')continue;
+   // The memory line has an address and eight isolated hex digits spaced three columns apart.
+   let blank=0;
+   for(let j=0;j<8;j++){
+    const start=x+Math.round((3.35+3*j)*p),end=x+Math.round((4.55+3*j)*p);
+    if(!ink(start,top,end,b))blank++
+   }
+   if(blank<7)continue;
+   const line=Array.from({length:8},(_,i)=>glyph(q,5+i*3));
+   if(line.filter(c=>c!=='?').length<4)continue;
+   mem=line.join(' ');memBottom=b
+  }
+  return {code:codes.join('\n'),mem,area:[Math.max(0,x-5),Math.max(0,first.y-6),Math.ceil(p*27)+12,memBottom-first.y+14]}
+ }
+ return scan(false)||scan(true)
+}
+
+function solveTrace46(source,dump){
+ const lines=source.toUpperCase().trim().split(/\r?\n/).map(s=>s.trim()).filter(Boolean);
+ const mem=dump.toUpperCase().trim().replace(/^00\s*:\s*/,'').replace(/\s/g,'');
+ if(!lines.length)throw Error('Нужны строки текущего задания от MOV до OUT.');
+ if(!gzSizes46.includes(lines.length))throw Error('Проверьте все строки от MOV до OUT. В задании бывает 3, 4, 6, 8, 10 или 12 строк.');
+ if(!mem)throw Error('Не видно памяти. В игре введите x и нажмите Enter, затем пришлите снимок вместе со строкой 00: или впишите её ниже.');
+ if(!/^[0-9A-F]{8}$/.test(mem))throw Error('Проверьте память. После 00: нужны восемь знаков 0–9 или A–F. Замените все знаки вопроса.');
+ const program=lines.map((s,i)=>{
+  const m=s.match(/^([0-9A-F]{2})\s+(MOV|ADD|SUB|JGE|OUT)\s+R0\s*(.*)$/);
+  const invalid=()=>{throw Error('Проверьте строку '+addr(i)+' и её значение. Сверьте с терминалом и исправьте текст ниже.')};
+  if(!m||m[1]!==addr(i)||m[2]!==(i===lines.length-1?'OUT':gzOps46[i]))return invalid();
+  const [,pc,op,tail]=m;
+  if(op==='OUT')return tail?invalid():{pc,op};
+  const operands=tail.replace(/\s+/g,'');
+  let a;
+  if(op==='MOV')a=operands.match(/^,\[0([0-7])\]$/);
+  else if(op==='JGE'){
+   a=operands.match(/^,([4-9ABC]),([0-9A-F]{2})$/);
+   if(a&&a[2]!==addr(i+2))return invalid()
+  }else a=operands.match(/^,([1-9])$/);
+  if(!a)return invalid();
+  return {pc,op,n:parseInt(a[1],16)}
+ });
+ let value=0,skip=false;
+ const notes=[];
+ for(const [i,{op,n,pc}] of program.entries()){
+  if(skip){notes.push(pc+'  пропуск по JGE');skip=false;continue}
+  if(op==='MOV'){
+   value=parseInt(mem[n],16);notes.push(pc+'  из ['+addr(n)+'] берём '+hx(value))
+  }else if(op==='OUT')notes.push(pc+'  OUT → '+hx(value));
+  else if(op==='JGE'){
+   skip=value>=n;
+   notes.push(pc+'  '+hx(value)+(skip?' ≥ ':' < ')+hx(n)+' → строка '+addr(i+(skip?2:1)))
+  }else{
+   const before=value;value=(value+(op==='ADD'?n:-n)+16)%16;
+   notes.push(pc+'  '+hx(before)+(op==='ADD'?' + ':' − ')+hx(n)+' → '+hx(value))
+  }
+ }
+ return {digit:hx(value),notes:notes.join('\n'),stage:gzSizes46.indexOf(lines.length)+1}
+}
+function traceReader46(){
+ return `<section id="reader46" class="gzpanel gzstep">
+ <div class="readhead46"><div><h2>GZ-4 по скриншоту</h2><small>Один снимок на каждый этап · обработка на устройстве</small></div>
+ <button type="button" class="gzbtn" id="reset46" hidden>Очистить</button></div>
+ <div class="flow46"><div class="capture46">
+ <p>В игре введите латинскую <code>x</code> и нажмите Enter. Снимите текущее задание от <code>MOV</code> до <code>OUT</code> вместе со строкой памяти <code>00:</code>.</p>
+ <input type="file" id="file46" accept="image/png,image/jpeg,image/webp" hidden>
+ <button type="button" id="drop46" aria-label="Выбрать скриншот терминала"><b>${icon('upload',20)} Выбрать скриншот</b><span>Перетащите сюда или вставьте через <kbd>Ctrl</kbd> + <kbd>V</kbd></span></button>
+ <div class="readtools46"><button type="button" id="paste46" class="gzbtn">Из буфера</button><button type="button" id="demo46" class="gzbtn">Пример</button><button type="button" id="manual46" class="gzbtn">Ввести текст</button></div>
+ <canvas id="shot46" hidden aria-label="Фрагмент снимка для сверки"></canvas>
+ </div><div class="inspect46">
+ <div class="result46" aria-live="polite"><div><small id="stage46">Ответ для терминала</small><output id="digit46">—</output></div>
+ <button type="button" class="gzbtn gzprimary" disabled id="copy46">Скопировать</button></div>
+ <p id="status46" role="status">После распознавания здесь появится один знак. Введите его в игре и нажмите Enter.</p>
+ <details id="edit46"><summary>Проверить и исправить данные</summary>
+ <label>Строки от MOV до OUT<textarea id="program46" maxlength="2400" rows="5" spellcheck="false" placeholder="00    MOV     R0, [03]&#10;01    ADD     R0, 5&#10;02    OUT     R0"></textarea></label>
+ <label>Память после 00: <input id="dump46" maxlength="64" autocomplete="off" spellcheck="false" placeholder="4 2 7 E 6 1 B A"></label>
+ <small>Если знак не распознан, замените «?» по снимку. Ответ обновится сразу.</small></details>
+ <details id="steps46" hidden><summary>Показать расчёт R0</summary><pre></pre></details>
+ </div></div></section>`
+}
+function mountReader46(box){
+ const q=id=>box.querySelector('#'+id+'46');
+ const program=q('program'),dump=q('dump'),digit=q('digit'),msg=q('status'),canvas=q('shot'),edit=q('edit'),steps=q('steps'),copy=q('copy'),file=q('file');
+ let serial=0,example=false;
+ function clearResult(){
+  digit.textContent='—';copy.disabled=true;copy.textContent='Скопировать';steps.hidden=true;steps.querySelector('pre').textContent='';q('stage').textContent='Ответ для терминала'
+ }
+ function reset(){
+  serial++;example=false;clearResult();program.value='';dump.value='';canvas.width=0;canvas.height=0;canvas.hidden=true;
+  q('reset').hidden=true;file.value='';edit.open=steps.open=false;msg.textContent='Вставьте снимок текущего задания или выберите файл.'
+ }
+ function solve(){
+  clearResult();q('reset').hidden=false;
+  try{
+   const result=solveTrace46(program.value,dump.value);
+   digit.textContent=result.digit;copy.disabled=false;steps.hidden=false;steps.querySelector('pre').textContent=result.notes;
+   q('stage').textContent=(example?'Пример':'Этап '+result.stage+' / 6')+' · R0';
+   msg.textContent=example?'Это учебный пример. Вставьте свой скриншот, чтобы получить ответ для игры.':'Сверьте данные со снимком. Введите '+result.digit+' в терминале и нажмите Enter. Для следующего этапа снова введите x.'
+  }catch(e){msg.textContent=e.message;edit.open=true}
+ }
+ function setText(s){
+  const lines=s.split(/\r?\n/).map(l=>l.trim());
+  const i=lines.findLastIndex(l=>/^00\s+MOV\b/i.test(l));
+  if(i<0)return false;
+  const current=lines.slice(i),end=current.findIndex(l=>/^[0-9a-f]{2}\s+OUT\b/i.test(l));
+  if(end<0)return false;
+  program.value=current.slice(0,end+1).join('\n');
+  dump.value=(current.slice(end+1).find(l=>/^00\s*:/.test(l))||'').replace(/^00\s*:\s*/,'');return true
+ }
+ async function read(fileBlob){
+  reset();q('reset').hidden=false;const ticket=serial;
+  msg.textContent='Читаю строки и память…';
+  let image;
+  try{
+   if(!fileBlob||!/^image\/(png|jpeg|webp)$/i.test(fileBlob.type)||fileBlob.size>24*1024*1024)throw Error('Выберите PNG, JPEG или WebP до 24 МБ.');
+   image=await createImageBitmap(fileBlob);
+   if(ticket!==serial||!box.isConnected)return;
+   if(image.width*image.height>18000000||image.width>8500||image.height>8500)throw Error('Снимок слишком большой. Обрежьте его до окна терминала.');
+   const src=document.createElement('canvas');src.width=image.width;src.height=image.height;
+   const ctx=src.getContext('2d',{willReadFrequently:true});ctx.drawImage(image,0,0);
+   const res=readScreen46(ctx.getImageData(0,0,src.width,src.height));
+   if(!res)throw Error('Не удалось прочитать задание. Снимите только терминал без уменьшения, от MOV до строки 00: после команды x. Можно ввести данные вручную.');
+   const [x,y,w,h]=res.area;canvas.width=w;canvas.height=h;canvas.hidden=false;
+   canvas.getContext('2d').drawImage(src,-x,-y);
+   program.value=res.code;dump.value=res.mem;program.rows=Math.min(12,res.code.split('\n').length);solve()
+  }catch(e){if(ticket===serial){msg.textContent=e instanceof DOMException?'Не удалось открыть изображение. Попробуйте PNG.':e.message;edit.open=true}}
+  finally{image?.close()}
+ }
+ q('reset').onclick=reset;
+ q('drop').onclick=()=>file.click();
+ file.onchange=()=>{if(file.files[0])read(file.files[0])};
+ box.ondragover=e=>{e.preventDefault();box.classList.add('drag46')};
+ box.ondragleave=()=>box.classList.remove('drag46');
+ box.ondrop=e=>{e.preventDefault();box.classList.remove('drag46');read(e.dataTransfer.files[0])};
+ q('paste').onclick=async()=>{
+  reset();const ticket=serial;msg.textContent='Читаю снимок из буфера…';
+  try{
+   const items=await navigator.clipboard.read();
+   if(serial!==ticket||!box.isConnected)return;
+   for(const item of items){
+    const type=item.types.find(t=>/^image\/(png|jpeg|webp)$/.test(t));
+    if(type){const blob=await item.getType(type);if(serial===ticket)read(blob);return}
+   }
+   msg.textContent='В буфере нет снимка. Снимите область через Win + Shift + S и вставьте через Ctrl + V.'
+  }catch{if(serial===ticket)msg.textContent='Нажмите Ctrl + V на этой вкладке или выберите файл.'}
+ };
+ box.onScreenPaste=e=>{
+  const blob=Array.from(e.clipboardData?.files||[]).find(f=>f.type.startsWith('image/'));
+  if(blob){e.preventDefault();read(blob);return}
+  const text=e.clipboardData?.getData('text/plain')||'';
+  if(text.length<=16000&&/^00\s+MOV\b/im.test(text)&&/^\s*00\s*:/m.test(text)){
+   e.preventDefault();reset();edit.open=true;setText(text);solve()
+  }
+ };
+ q('manual').onclick=()=>{edit.open=true;program.focus()};
+ q('demo').onclick=()=>{
+  reset();example=true;edit.open=true;
+  setText('00    MOV     R0, [03]\n01    ADD     R0, 5\n02    SUB     R0, 7\n03    JGE     R0, B, 05\n04    ADD     R0, 1\n05    OUT     R0\n00:  4  2  7  E  6  1  B  A');
+  solve();steps.open=true
+ };
+ program.oninput=dump.oninput=()=>{serial++;example=false;solve()};
+ copy.onclick=async()=>{
+  if(copy.disabled)return;
+  const v=digit.textContent,token=serial;
+  try{await navigator.clipboard.writeText(v);if(serial===token)copy.textContent='Скопировано'}
+  catch{if(serial===token)msg.textContent='Введите '+v+' вручную. Буфер обмена недоступен.'}
+ }
+}
+document.addEventListener('paste',e=>{
+ const box=document.getElementById('reader46');
+ if(box&&box.getClientRects().length&&!document.querySelector('dialog[open]'))box.onScreenPaste?.(e)
+});
+
 function newTrace(level=0,message=''){
- const rng=n=>Math.floor(Math.random()*n),mem=Array.from({length:8},()=>rng(16)),start=rng(8),ops=['MOV','ADD','SUB','JGE','ADD','SUB','ADD','JGE','SUB','ADD','SUB'];
- const length=[3,4,6,8,10,12][level],rows=[],notes=[];
+ const rng=n=>Math.floor(Math.random()*n),mem=Array.from({length:8},()=>rng(16)),start=rng(8),ops=gzOps46;
+ const length=gzSizes46[level],rows=[],notes=[];
  let r=mem[start],skip=false;
  rows.push('00   MOV   R0, ['+addr(start)+']');notes.push('00   ['+addr(start)+'] → '+hx(r));
  for(let i=1;i<length-1;i++){
@@ -3461,11 +3788,12 @@ function traceBox(){
  const t=traceState??=newTrace();
  return `<article class="gzpanel gzstep" id="gztrainer"><div class="gzline gzbetween"><h3>Тренажёр GZ-4</h3><code>${t.done?'6 / 6 · готово':'Этап '+(t.level+1)+' / 6'}</code></div>
  <div class="gzprogress">${Array.from({length:6},(_,i)=>`<i class="${i<t.level||t.done?'passed':i===t.level?'current':''}"></i>`).join('')}</div>
- <small>Локальная тренировка. Каждая задача получает новую память.</small>
+ <small>Учебное задание. Здесь случайные значения. Для ответа на своё задание используйте снимок выше.</small>
  ${t.message?`<div role="status" class="bktest">${esc(t.message)}</div>`:''}
  ${t.done?'':`<pre class="gzlisting">${t.rows.join('\n')}</pre>
  ${t.seen?`<div class="gzhex">${t.mem.map((x,i)=>`<div><small>${addr(i)}</small><b>${hx(x)}</b></div>`).join('')}</div>
  <div class="gzline"><label>Регистр R0<input id="gzanswer" maxlength="1" autocomplete="off" placeholder="0–F"></label>${btn('answer','Проверить',false,'gzprimary')}</div>
+ <div class="keys46" aria-label="Символы R0">${Array.from(gzDigits46,v=>btn('digit:'+v,v)).join('')}</div>
  <details><summary>Показать ход вычислений</summary><pre>${t.notes.join('\n')}</pre></details>`:btn('memory','x · Показать память',false,'gzprimary')}`}
  ${btn('restart',t.done?'Новая тренировка':'Начать заново')}</article>`
 }
@@ -3483,7 +3811,7 @@ function traceAction(action){
  root.querySelector('#gztrainer').outerHTML=traceBox();root.querySelector('#gzanswer')?.focus({preventScroll:true})
 }
 function gz4Page(){
- return `<div class="gzgrid guide"><div class="gzstack">
+ return `${traceReader46()}<div class="gzgrid guide"><div class="gzstack">
  ${box('Как отключить безопасный режим',`<p>На игровом терминале гизмосов откройте оболочку <code>sh</code>. Если вы в редакторе, сохраните файл и выйдите через Esc и <code>:q</code>. Введите команду без двоеточия в начале.</p>${snippet('mon -t rom:04','Копировать команду')}
  <ol><li>В приглашении <code>gz4:R0&gt;</code> введите <code>x</code> и нажмите Enter. Это обязательно на каждом этапе.</li><li>Найдите адрес из MOV в памяти 00–07. Начните счёт с нуля. Например, [03] означает четвёртое значение.</li><li>Выполните строки по порядку. На OUT введите одну шестнадцатеричную цифру R0 без префикса, затем Enter.</li><li>Пройдите шесть заданий подряд. Ошибка сбрасывает серию. Длина листинга растёт от 3 до 12 строк. Команда <code>q</code> выходит, повторный запуск монитора возвращает активное задание.</li></ol>`)}
  ${box('Как считать R0',`<p>После 9 идут A, B, C, D, E, F — числа 10–15. Регистр хранит одну цифру. При переполнении вычтите 16, при отрицательном результате прибавьте 16.</p>
@@ -3499,7 +3827,7 @@ const tabIcon37={build:'circuit-board',pixel:'grid-3x3',hub:'network',injector:'
 function renderG(){window.syncGuide36?.();
  root=document.querySelector('#gMain');root.innerHTML=`<div id="gz"><div class="gzheader"><div class="gzline">${pic(M.Robot,60)}<div><h2>Гизмосы</h2><small>Мастерская робототехника</small></div></div><nav class="gznav" aria-label="Инструменты и руководства">${all(tabs,(k,t)=>`<button type="button" class="gzbtn" data-gz="view:${k}" aria-pressed="${pane===k}">${icon(tabIcon37[k],16)}<span>${t}</span></button>`)}</nav></div><div id="gzbody">${pane==='build'?`<div class="gzwork">${form()}<div id="gzresult" aria-live="polite">${output()}</div></div>`:guides36[pane]||(pane==='examples'?examplesPage():pane==='gz4'?gz4Page():pane==='script'?scriptPage():pane==='ui'?uiPage():pane==='combat'?combatHub():pane==='guide'?guide():pane==='blocks'?blockHelp():pane==='manual'?free():library())}</div>
  <footer><details><summary>Источники и проверка</summary><p>Сверка с <a target="_blank" rel="noopener noreferrer" href="https://github.com/dead-space-server/dead-space-14/tree/c93c0c4ba18184b24695c78b626a8041d95b91d0">Dead Space 14 · c93c0c4b</a>. Геометрия и материалы взяты из прототипов и рецептов принтера. В сборщике проверяются разводка, связь с процессором, имена и длина текста. Проверьте программу через :make, а доступ, действия механизмов и движение — в игре.</p><p>GizmoCircuits, GizmoArcade, GizmoHUB и практикум по сборке. «Основы программирования на ГизмоСкрипте», включая главы 17–21 и справочник. GizmoUI — разделы о панелях, составных экранах, примерах и сети. Спрайты из <a href="https://github.com/dead-space-server/dead-space-14/tree/c93c0c4ba18184b24695c78b626a8041d95b91d0/Resources/Textures/_DeadSpace/Objects/Gizmo" target="_blank" rel="noopener noreferrer">Objects/Gizmo</a> — Blue Dog Doc для «Мёртвого Космоса», <a href="https://creativecommons.org/licenses/by-sa/3.0/" target="_blank" rel="noopener noreferrer">CC BY-SA 3.0</a>. Показан первый кадр.</p></details></footer></div>`;
- root.onclick=clickG;if(pane==='blocks'&&lineStep)selectBlock(lineStep);
+ root.onclick=clickG;if(pane==='gz4')mountReader46(root.querySelector('#reader46'));if(pane==='blocks'&&lineStep)selectBlock(lineStep);
  root.oninput=e=>{
  const v=e.target.value;
  if(e.target.id==='gzcompare'){compareProgram(v);return}
@@ -3552,6 +3880,7 @@ async function clickG(e){
  const t=exampleSet()[k];
  if(t.logic){o={...parse(demos.simple[1]),type:'logic',logic:t.logic};size=0;query=t.title;active=0;return goto('build')}
  loadQuery(t.query);root.scrollIntoView({block:'start'});return}
+ if(id==='digit'){const input=root.querySelector('#gzanswer');input.value=k;input.setCustomValidity('');input.focus({preventScroll:true});return}
  if(['memory','restart','answer'].includes(id))return traceAction(id);
  if(id==='snippet'){
  const pre=el.previousElementSibling,label=el.textContent;let ok=false;
@@ -3614,7 +3943,7 @@ function indexG(){
  for(const b of boards)add27('gzboard'+b.cap,boardTitle(b.cap),'Наука','Гизмосы · Платы','cpu',()=>open('boards',''),'плата гизмоса '+M[b.b].n+' '+b.cap);
  add27('gzblocks','Блочный редактор · blocks','Наука','Гизмосы','cpu',()=>open('blocks',''),'гизмосы блоки block blocks flash blocks когда если иначе шаблоны грузчик фонарик программирование плата прошивка');
  add27('gzguide','Монтаж, пайка и ремонт плат','Наука','Гизмосы','circuit-board',()=>open('guide',''),'гизмосы сборка монтажный стол робототехник пайка выпаять разобрать чертеж');
- for(const [id,title,words] of [['examples','Примеры гизмосов','новое обновление сервер шаблоны'],['gz4','GZ-4 · взлом терминала','снять отключить безопасный режим защита mon rom:04 safety reset взлом gz4'],['ui','GizmoUI · панели и дисплеи','экран кнопка дисплей стена интерфейс разметка'],['script','GizmoScript · терминал','симулятор функции осциллограф команды отладка']])add27('gznav'+id,title,'Наука','Гизмосы','cpu',()=>open(id,''),words);
+ for(const [id,title,words] of [['examples','Примеры гизмосов','новое обновление сервер шаблоны'],['gz4','GZ-4 · взлом терминала','снять отключить безопасный режим защита mon rom:04 safety reset взлом gz4 распознать скриншот решение R0'],['ui','GizmoUI · панели и дисплеи','экран кнопка дисплей стена интерфейс разметка'],['script','GizmoScript · терминал','симулятор функции осциллограф команды отладка']])add27('gznav'+id,title,'Наука','Гизмосы','cpu',()=>open(id,''),words);
  for(const [k,[name,q]] of Object.entries(demos))add27('gzd:'+k,'Гизмос · '+name,'Наука','Сборщик','cpu',()=>{open('build','');loadQuery(q)},[q,advanced[k]?.aliases||battle[k]?.[5]||'','программирование гизмоскрипт робот'])
 }
 return {render:renderG,index:indexG,tabs,pane:()=>pane==='build'&&['injpanel','injseat','fox36'].includes(o.task)?o.task:pane,select(k){

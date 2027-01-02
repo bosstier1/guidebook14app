@@ -19,16 +19,49 @@ window.lobby39=(home,icon,host)=>{
  fleet.innerHTML='<div class="cap39">'+icon('network',17)+'<h2>Серверы</h2><button aria-label="Обновить статусы" title="Обновить">'+icon('refresh-cw',15)+'</button></div><div id="ships39"></div><div class="clock39" role="status"></div>';
  let busy=false,last=0;
  const stamp=fleet.querySelector('.clock39'),refresh=fleet.querySelector('button');
+ const mapIcon='<svg class="i" aria-hidden="true" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M2 5l7-3 6 3 7-3v17l-7 3-6-3-7 3zM9 2v17M15 5v17"/></svg>';
+ const two=n=>String(n).padStart(2,'0');
+ let clocks=[],ticker;
+ function updateClocks(){
+  const now=Date.now();
+  for(const clock of clocks){
+   const seconds=Math.floor((now-Number(clock.dataset.start))/1000);
+   const days=Math.floor(seconds/86400);
+   clock.textContent=seconds<0?'—':(days?days+' дн. ':'')+
+    [Math.floor(seconds/3600)%24,Math.floor(seconds/60)%60,seconds%60].map(two).join(':');
+  }
+ }
+ function syncClocks(){
+  clearInterval(ticker);
+  if(!clocks.length||home.hidden||document.hidden)return;
+  updateClocks();
+  ticker=setInterval(updateClocks,1000);
+ }
  function render(data,loading=false){
   $('ships39').innerHTML=hosts.map(([name,domain])=>{
    const x=data?.find(a=>a.address==='ss14s://'+domain||a.address==='ss14s://'+domain+'/')?.statusData;
    const reboot=x?.restarting===true||x?.status==='restarting'||x?.run_level==='restarting';
-   const known=Number.isInteger(x?.players);
-   const state=reboot?'Перезапуск':!known?(loading?'Проверка…':'Нет данных'):['Лобби','В игре','Конец раунда'][x.run_level]||'Онлайн';
-   const line=[state,known&&!reboot&&x.preset].filter(Boolean).join(' · ');
-   const hint=['ss14s://'+domain,x?.map,x?.round_id?'Раунд №'+x.round_id:'','Копировать адрес'].filter(Boolean).join(' · ');
-   return '<button type="button" class="ship39 '+(reboot?'restart':known?'ready':'')+'" data-server="'+domain+'" title="'+esc(hint)+'"><i></i><span><b>'+name+'</b><small>'+esc(line)+'</small></span><strong>'+(known&&!reboot?x.players+(x.soft_max_players?'<em> / '+Number(x.soft_max_players)+'</em>':''):'—')+'</strong></button>'
-  }).join('')
+   const known=Number.isInteger(x?.players)&&x.players>=0;
+   const offline=!loading&&!reboot&&data!==null&&(!known||x.status==='offline'||x.online===false);
+   const available=known&&!reboot&&!offline;
+   const lobby=available&&(x.run_level===0||x.run_level==='0'||x.run_level==='lobby');
+   const active=available&&Number(x.run_level)===1;
+   const state=loading?'Проверка…':reboot?'Перезапуск':offline?'OFFLINE':!known?'Нет данных':
+    lobby?'В лобби':active?'В игре':Number(x.run_level)===2?'Конец раунда':'Онлайн';
+   const style=reboot?'restart':offline?'offline':lobby?'lobby':available?'ready':'';
+   const line=[state,available&&!lobby&&x.preset].filter(Boolean).join(' · ');
+   const map=available&&typeof x.map==='string'?x.map.trim():'';
+   const start=active&&typeof x.round_start_time==='string'?Date.parse(x.round_start_time):NaN;
+   const timed=Number.isFinite(start)&&start>0&&start<=Date.now()+60000;
+   const hint=['ss14s://'+domain,map,available&&!lobby&&x.round_id?'Раунд №'+x.round_id:'','Копировать адрес'].filter(Boolean).join(' · ');
+   const details=map||active?'<small class="round44">'+
+    '<span class="map44">'+mapIcon+'<span><span class="sr44">Карта </span>'+esc(map||'Карта неизвестна')+'</span></span>'+
+    (active?'<span class="duration44">'+icon('clock',13)+'<span class="sr44">Время раунда </span><span'+
+     (timed?' data-start="'+start+'"':'')+'>—</span></span>':'')+'</small>':'';
+   return '<button type="button" class="ship39 ' +style+'" data-server="'+domain+'" title="'+esc(hint)+'"><i></i><b>'+name+'</b><strong>'+(available?x.players+(x.soft_max_players?'<em> / '+Number(x.soft_max_players)+'</em>':''):'—')+'</strong><small class="mode44">'+esc(line)+'</small>'+details+'</button>'
+  }).join('');
+  clocks=fleet.querySelectorAll('[data-start]');
+  syncClocks();
  }
  fleet.addEventListener('click',async e=>{
   const el=e.target.closest('[data-server]');if(!el)return;const a='ss14s://'+el.dataset.server;
@@ -45,7 +78,8 @@ window.lobby39=(home,icon,host)=>{
   finally{busy=false;refresh.disabled=false}
  }
  render(null,true);refresh.onclick=()=>{if(Date.now()-last<10000){stamp.textContent='Повторная проверка через несколько секунд';return}load()};
- new MutationObserver(load).observe(home,{attributes:true,attributeFilter:['hidden']});document.addEventListener('visibilitychange',load);setInterval(load,45000);setTimeout(load,200);
+ function visibility(){syncClocks();load()}
+ new MutationObserver(visibility).observe(home,{attributes:true,attributeFilter:['hidden']});document.addEventListener('visibilitychange',visibility);setInterval(load,45000);setTimeout(load,200);
  const app=host&&window.chrome?.webview;
  const local=window.guideVersion39;
  const latest=repo+'/archive/refs/heads/main.zip';
